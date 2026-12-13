@@ -15,7 +15,9 @@ Vite menampilkan alamat pratinjau lokal. Untuk memeriksa tipe dan membangun vers
 
 ## Mengubah konten
 
-- Edit `src/catalog.ts` untuk judul, soal, jawaban, dan jalur media. Simpan media di `assets/`.
+- Edit `src/catalog.ts` untuk judul episode, sinopsis, pembahasan video, dan jalur media. Simpan media di `assets/`.
+- Simpan bank soal di [src/data/kuis/](src/data/kuis/), satu file JSON per episode. Contoh siap edit ada di [episode-01.json](src/data/kuis/episode-01.json). Urutan `questions` menentukan urutan tayang. Isi `text` dengan pertanyaan, `choices` dengan pilihan unik, `answer` dengan teks persis salah satu pilihan, dan `explanation` dengan langkah penyelesaian.
+- Untuk episode baru, salin file contoh, ganti nomor `episode` sesuai nomor di katalog, lalu impor dan tambahkan bank baru ke daftar `quizzes` di `src/catalog.ts`. Jalankan `npm run build` setelah mengubah data. Tautan bio untuk Episode 1 adalah [Coba kuis Episode 01](https://otakturbo.ai.id/#kuis-episode-01).
 - Edit `src/Home.tsx` dan `src/StoryDialog.tsx` untuk beranda dan interaksi. Header serta footer bersama ada di `src/Layout.tsx`.
 - Edit `src/Guide.tsx` untuk panduan desain. Gaya visual ada di `style.css` dan `panduan.css`.
 

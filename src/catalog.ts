@@ -1,3 +1,5 @@
+import episode01Quiz from './data/kuis/episode-01.json';
+
 interface Card {
   id: string;
   title: string;
@@ -21,11 +23,8 @@ export interface Episode extends Card {
 
 export interface Quiz extends Card {
   kind: 'kuis';
-  question: string;
-  answers: string[];
-  correct: number;
-  explanation: string;
-  hint: string;
+  episode: string;
+  questions: { text: string; choices: string[]; answer: string; explanation: string }[];
 }
 
 export type Story = Episode | Quiz;
@@ -51,15 +50,16 @@ export const episodes: Episode[] = [
   }
 ];
 
-const quiz: Quiz = {
-  id: 'quiz', kind: 'kuis', title: 'Dua keran, satu bak.', label: 'Kuis singkat',
-  topic: 'Coba satu soal debit air', cover: 'assets/keran.webp', coverClass: 'keran',
-  alt: 'Dua keran mengalir ke satu bak',
-  question: 'Keran A mengisi bak kosong dalam 6 menit. Kalau keran B ikut dibuka sejak awal dan debit A tetap, kapan bak yang sama penuh?',
-  answers: ['A · Kurang dari 6 menit', 'B · Tepat 6 menit', 'C · Lebih dari 6 menit'],
-  correct: 0,
-  explanation: 'Betul! Bak penuh dalam kurang dari 6 menit karena keran B menambah air yang masuk tiap menit.',
-  hint: 'Coba pikir lagi. Keran A tetap mengalir seperti semula, dan keran B menambah air di bak yang sama.'
-};
+export const quizzes: Quiz[] = [episode01Quiz].map(bank => {
+  const episode = episodes.find(item => item.number === bank.episode);
+  if (!episode || !bank.questions.length) throw new Error('Bank kuis tidak memiliki episode atau soal: ' + bank.episode);
+  for (const question of bank.questions) {
+    if (question.choices.length < 2 || new Set(question.choices).size !== question.choices.length || !question.choices.includes(question.answer)) {
+      throw new Error('Periksa pilihan dan kunci kuis: ' + question.text);
+    }
+  }
+  return { ...episode, ...bank, id: 'kuis-episode-' + bank.episode, kind: 'kuis',
+    label: 'Kuis Episode ' + bank.episode, topic: bank.questions.length + ' soal · ' + episode.topic };
+});
 
-export const collection: Story[] = [...episodes, quiz];
+export const collection: Story[] = [...episodes, ...quizzes];

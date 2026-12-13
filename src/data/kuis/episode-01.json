@@ -1,0 +1,23 @@
+{
+  "episode": "01",
+  "questions": [
+    {
+      "text": "12 pekerja bisa membangun satu rumah dalam 15 hari. Berapa hari lebih cepat rumah itu selesai kalau sejak awal ada 20 pekerja? Pekerjaannya sama dan kecepatan tiap pekerja tetap sama.",
+      "choices": ["3 hari", "6 hari", "9 hari"],
+      "answer": "6 hari",
+      "explanation": "Total pekerjaan adalah 12 × 15 = 180 orang-hari. Dengan 20 pekerja, rumah selesai dalam 180 ÷ 20 = 9 hari. Waktu yang dihemat adalah 15 − 9 = 6 hari."
+    },
+    {
+      "text": "Di proyek sebelah, 8 pekerja biasanya butuh 12 hari untuk menyelesaikan satu rumah. Mandor ingin selesai dalam 8 hari. Kalau kemampuan tiap pekerja sama dan tetap, berapa pekerja tambahan yang dibutuhkan sejak awal?",
+      "choices": ["4 pekerja", "8 pekerja", "12 pekerja"],
+      "answer": "4 pekerja",
+      "explanation": "Beban kerjanya 8 × 12 = 96 orang-hari. Agar selesai dalam 8 hari, mandor perlu 96 ÷ 8 = 12 pekerja. Sudah ada 8 pekerja, jadi cukup tambah 4."
+    },
+    {
+      "text": "Keran A mengisi bak kosong dalam 6 menit. Sekarang keran B juga mengalir ke bak yang sama sejak awal. Kalau debit A tetap dan air tidak bocor, kapan bak penuh?",
+      "choices": ["Tepat 6 menit", "Lebih dari 6 menit", "Kurang dari 6 menit"],
+      "answer": "Kurang dari 6 menit",
+      "explanation": "Keran B menambah air yang masuk tiap menit. Volume bak tetap, jadi waktu pengisiannya lebih singkat. Untuk menghitung waktu persisnya, kita juga perlu tahu debit keran B."
+    }
+  ]
+}

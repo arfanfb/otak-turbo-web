@@ -1,10 +1,11 @@
 import { useState } from 'react';
-import { collection, episodes } from './catalog';
-import type { Story } from './catalog';
+import { collection, episodes, quizzes } from './catalog';
+import type { Episode, Story } from './catalog';
 import { Header, Footer } from './Layout';
 import { StoryDialog } from './StoryDialog';
+import { EpisodeQuiz } from './EpisodeQuiz';
 
-type OpenStory = (story: Story) => void;
+type OpenStory = (story: Episode) => void;
 const filters = [
   { value: 'semua', label: 'Semua' }, { value: 'episode', label: 'Episode' }, { value: 'kuis', label: 'Kuis' }
 ] as const;
@@ -12,6 +13,7 @@ const filters = [
 function Featured({ onOpen }: { onOpen: OpenStory }) {
   const [index, setIndex] = useState(0);
   const episode = episodes[index];
+  const quiz = quizzes.find(item => item.episode === episode.number);
   const step = (delta: number) => setIndex(current => (current + delta + episodes.length) % episodes.length);
   return (
     <section className={episode.coverClass === 'radio' ? 'hero radio-feature' : 'hero'} id="pilihan" aria-label="Episode pilihan">
@@ -22,6 +24,7 @@ function Featured({ onOpen }: { onOpen: OpenStory }) {
           <p id="hero-desc">{episode.question}</p>
           <div className="hero-cta">
             <button className="primary" id="watch-feature" onClick={() => onOpen(episode)}><span className="play" /> Tonton episode</button>
+            {quiz && <a className="hero-quiz" href={'#' + quiz.id}>Coba kuisnya ↓</a>}
             <span className="time"><i className="clock" /> {episode.duration} detik</span>
           </div>
         </div>
@@ -56,8 +59,8 @@ function Collection({ onOpen }: { onOpen: OpenStory }) {
         </div>
       </div>
       <div className="cards">
-        {visible.map(story => (
-          <button className="card" key={story.id} data-kind={story.kind} data-open={story.id} onClick={() => onOpen(story)}>
+        {visible.map(story => {
+          const contents = <>
             <span className={'cover ' + story.coverClass}>
               <img src={story.cover} alt={story.alt} />
               <small>{story.kind === 'episode' ? durationLabel(story.duration) : 'KUIS'}</small>
@@ -66,8 +69,11 @@ function Collection({ onOpen }: { onOpen: OpenStory }) {
               <span className="eyebrow">{story.label} <b>/</b> TIU CPNS</span>
               <strong>{story.title}</strong><span>{story.topic}</span>
             </span>
-          </button>
-        ))}
+          </>;
+          return story.kind === 'kuis'
+            ? <a className="card" key={story.id} data-kind={story.kind} href={'#' + story.id}>{contents}</a>
+            : <button className="card" key={story.id} data-kind={story.kind} data-open={story.id} onClick={() => onOpen(story)}>{contents}</button>;
+        })}
       </div>
     </section>
   );
@@ -89,11 +95,13 @@ function About() {
 }
 
 export function Home() {
-  const [story, setStory] = useState<Story | null>(null);
+  const [story, setStory] = useState<Episode | null>(null);
   return <>
     <a className="skip" href="#koleksi">Lewati ke koleksi</a>
     <Header />
-    <main><Featured onOpen={setStory} /><Collection onOpen={setStory} /><About /></main>
+    <main><Featured onOpen={setStory} /><Collection onOpen={setStory} />
+      {quizzes.map(quiz => <EpisodeQuiz key={quiz.id} quiz={quiz} />)}
+      <About /></main>
     <Footer />
     {story && <StoryDialog story={story} onDismiss={() => setStory(null)} />}
   </>;

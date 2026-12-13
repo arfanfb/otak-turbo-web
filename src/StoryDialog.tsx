@@ -1,19 +1,6 @@
-import { useLayoutEffect, useRef, useState } from 'react';
-import type { Episode, Quiz, Story } from './catalog';
-
-function QuizPanel({ quiz }: { quiz: Quiz }) {
-  const [answer, setAnswer] = useState<number | null>(null);
-  const feedback = answer === null ? '' : answer === quiz.correct ? quiz.explanation : quiz.hint;
-  return <>
-    <p>{quiz.question}</p>
-    <div className="answers">
-      {quiz.answers.map((choice, index) => (
-        <button key={choice} aria-pressed={answer === index} onClick={() => setAnswer(index)}>{choice}</button>
-      ))}
-    </div>
-    <p className="feedback" role="status">{feedback}</p>
-  </>;
-}
+import { useLayoutEffect, useRef } from 'react';
+import type { Episode } from './catalog';
+import { quizzes } from './catalog';
 
 function VideoPanel({ episode }: { episode: Episode }) {
   return <>
@@ -23,8 +10,9 @@ function VideoPanel({ episode }: { episode: Episode }) {
   </>;
 }
 
-export function StoryDialog({ story, onDismiss }: { story: Story; onDismiss: () => void }) {
+export function StoryDialog({ story, onDismiss }: { story: Episode; onDismiss: () => void }) {
   const ref = useRef<HTMLDialogElement>(null);
+  const quiz = quizzes.find(item => item.episode === story.number);
   useLayoutEffect(() => { ref.current?.showModal(); }, []);
   return (
     <dialog id="viewer" ref={ref} aria-labelledby="modal-title" onClose={onDismiss}
@@ -35,7 +23,9 @@ export function StoryDialog({ story, onDismiss }: { story: Story; onDismiss: () 
           <button className="close" aria-label="Tutup" onClick={() => ref.current?.close()}>×</button>
         </div>
         <h2 id="modal-title">{story.title}</h2>
-        <div id="modal-body">{story.kind === 'episode' ? <VideoPanel episode={story} /> : <QuizPanel quiz={story} />}</div>
+        <div id="modal-body"><VideoPanel episode={story} />
+          {quiz && <a className="textlink" href={'#' + quiz.id} onClick={() => ref.current?.close()}>Coba kuis Episode {story.number} →</a>}
+        </div>
       </div>
     </dialog>
   );
