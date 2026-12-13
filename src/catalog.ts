@@ -1,4 +1,5 @@
 import episode01Quiz from './data/kuis/episode-01.json';
+import episode02Quiz from './data/kuis/episode-02.json';
 
 interface Card {
   id: string;
@@ -50,7 +51,7 @@ export const episodes: Episode[] = [
   }
 ];
 
-export const quizzes: Quiz[] = [episode01Quiz].map(bank => {
+export const quizzes: Quiz[] = [episode01Quiz, episode02Quiz].map(bank => {
   const episode = episodes.find(item => item.number === bank.episode);
   if (!episode || !bank.questions.length) throw new Error('Bank kuis tidak memiliki episode atau soal: ' + bank.episode);
   for (const question of bank.questions) {

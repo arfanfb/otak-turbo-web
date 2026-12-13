@@ -1,0 +1,125 @@
+{
+  "episode": "02",
+  "questions": [
+    {
+      "text": "Kru radio berangkat pukul 08.10. Perjalanan ke studio makan waktu 1,25 jam. Pukul berapa mereka tiba?",
+      "choices": ["09.15", "09.25", "09.35"],
+      "answer": "09.25",
+      "explanation": "Seperempat jam itu 60 ÷ 4 = 15 menit. Dari pukul 08.10, maju 1 jam ke 09.10 lalu tambah 15 menit sampai 09.25."
+    },
+    {
+      "text": "Penyiar punya slot 0,75 jam untuk acara musik. Berapa menit yang bisa ia pakai?",
+      "choices": ["45 menit", "60 menit", "75 menit"],
+      "answer": "45 menit",
+      "explanation": "Satu jam berisi 60 menit. Jadi 0,75 × 60 = 45 menit."
+    },
+    {
+      "text": "Dina meminjam sepeda selama 90 menit. Aplikasi mencatat durasinya dalam jam desimal. Angka mana yang harus muncul?",
+      "choices": ["0,90 jam", "1,30 jam", "1,50 jam"],
+      "answer": "1,50 jam",
+      "explanation": "Dari 90 menit, 60 menit pertama adalah satu jam. Sisa 30 menit adalah setengah jam. Totalnya 1,50 jam."
+    },
+    {
+      "text": "Mesin cuci mulai berputar pukul 16.48. Program singkatnya berjalan ⅓ jam. Pukul berapa cucian selesai?",
+      "choices": ["17.08", "17.18", "17.21"],
+      "answer": "17.08",
+      "explanation": "Sepertiga jam adalah 60 ÷ 3 = 20 menit. Dari 16.48, maju 12 menit ke 17.00 lalu 8 menit lagi ke 17.08."
+    },
+    {
+      "text": "Satu jingle berdurasi 0,4 menit. Berapa detik durasinya?",
+      "choices": ["4 detik", "24 detik", "40 detik"],
+      "answer": "24 detik",
+      "explanation": "Kalikan bagian menit dengan 60. Durasi jingle adalah 0,4 × 60 = 24 detik."
+    },
+    {
+      "text": "Kereta berangkat pukul 14.05. Raka ingin sudah berada di peron 10 menit sebelumnya. Jika perjalanan ke peron butuh 35 menit, paling lambat pukul berapa ia harus berangkat?",
+      "choices": ["13.30", "13.40", "13.20"],
+      "answer": "13.20",
+      "explanation": "Target tiba di peron adalah 13.55. Mundur 35 menit dari 13.55 menghasilkan 13.20."
+    },
+    {
+      "text": "Film mulai tepat pukul 19.40 dan selesai pukul 21.15. Berapa lama film diputar?",
+      "choices": ["1 jam 25 menit", "1 jam 35 menit", "1 jam 45 menit"],
+      "answer": "1 jam 35 menit",
+      "explanation": "Dari 19.40 ke 20.40 lewat satu jam. Dari 20.40 ke 21.15 lewat 35 menit lagi."
+    },
+    {
+      "text": "Lina memanggang roti selama ¾ jam, lalu mendinginkannya selama 0,2 jam. Berapa menit total kedua tahap itu?",
+      "choices": ["47 menit", "65 menit", "57 menit"],
+      "answer": "57 menit",
+      "explanation": "Memanggang butuh ¾ × 60 = 45 menit. Mendinginkan butuh 0,2 × 60 = 12 menit. Totalnya 57 menit."
+    },
+    {
+      "text": "Satu putaran latihan lari memakan waktu 1 menit 45 detik. Jika kecepatannya tetap, berapa lama empat putaran tanpa jeda?",
+      "choices": ["7 menit", "6 menit 40 detik", "7 menit 45 detik"],
+      "answer": "7 menit",
+      "explanation": "Satu putaran berlangsung 60 + 45 = 105 detik. Empat putaran berlangsung 420 detik, tepat 7 menit."
+    },
+    {
+      "text": "Perpustakaan buka pukul 08.30 dan tutup pukul 16.00. Layanan berhenti selama ¾ jam untuk istirahat. Berapa lama layanan tersedia?",
+      "choices": ["6 jam 15 menit", "7 jam 15 menit", "6 jam 45 menit"],
+      "answer": "6 jam 45 menit",
+      "explanation": "Dari buka sampai tutup ada 7 jam 30 menit. Kurangi waktu istirahat 45 menit, tersisa 6 jam 45 menit layanan."
+    },
+    {
+      "text": "Alarm oven menunjukkan sisa 2.700 detik. Berapa menit lagi sampai alarm berbunyi?",
+      "choices": ["27 menit", "45 menit", "75 menit"],
+      "answer": "45 menit",
+      "explanation": "Setiap 60 detik sama dengan satu menit. Bagi 2.700 dengan 60 untuk mendapatkan 45 menit."
+    },
+    {
+      "text": "Naya naik bus pukul 23.38. Perjalanan berlangsung 0,65 jam. Pukul berapa ia turun keesokan harinya?",
+      "choices": ["00.17", "00.03", "00.43"],
+      "answer": "00.17",
+      "explanation": "Waktu tempuhnya 0,65 × 60 = 39 menit. Ada 22 menit menuju tengah malam. Sisa 17 menit membawa Naya ke 00.17."
+    },
+    {
+      "text": "Satu sesi rekaman berlangsung 52 menit 30 detik. Bagian sepanjang ¼ jam dipotong. Berapa durasi rekaman yang tersisa?",
+      "choices": ["27 menit 30 detik", "37 menit 15 detik", "37 menit 30 detik"],
+      "answer": "37 menit 30 detik",
+      "explanation": "Seperempat jam sama dengan 15 menit. Setelah 15 menit dipotong dari 52 menit 30 detik, sisanya 37 menit 30 detik."
+    },
+    {
+      "text": "Rute A butuh 1,4 jam naik bus. Rute B butuh 55 menit naik kereta lalu 25 menit jalan kaki. Tanpa waktu tunggu, rute mana yang lebih cepat?",
+      "choices": ["Rute B, 4 menit lebih cepat", "Rute A, 4 menit lebih cepat", "Keduanya sama cepat"],
+      "answer": "Rute B, 4 menit lebih cepat",
+      "explanation": "Rute A butuh 1,4 × 60 = 84 menit. Rute B butuh 55 + 25 = 80 menit, jadi rute B lebih cepat 4 menit."
+    },
+    {
+      "text": "Kelas daring dijadwalkan pukul 10.50 selama ⅚ jam. Kelas mulai terlambat 12 menit dan durasinya tetap. Pukul berapa kelas selesai?",
+      "choices": ["11.40", "11.52", "12.02"],
+      "answer": "11.52",
+      "explanation": "Kelas mulai pukul 11.02. Durasi ⅚ × 60 = 50 menit, sehingga kelas selesai pukul 11.52."
+    },
+    {
+      "text": "Studio disewa selama 2,5 jam. Tiga band mendapat waktu bermain yang sama. Di antara band ada dua kali pergantian alat, masing-masing 15 menit. Berapa menit jatah bermain tiap band?",
+      "choices": ["40 menit", "45 menit", "50 menit"],
+      "answer": "40 menit",
+      "explanation": "Sewa studio berlangsung 150 menit. Dua pergantian menghabiskan 30 menit. Bagikan sisa 120 menit kepada tiga band, masing-masing mendapat 40 menit."
+    },
+    {
+      "text": "Di layar penyunting video tertulis durasi 02:24, artinya 2 menit 24 detik. Berapa durasinya dalam menit desimal?",
+      "choices": ["2,24 menit", "2,60 menit", "2,40 menit"],
+      "answer": "2,40 menit",
+      "explanation": "Bagian detiknya setara dengan 24 ÷ 60 = 0,40 menit. Tambahkan 2 menit utuh sehingga durasinya 2,40 menit."
+    },
+    {
+      "text": "Dalam sesi belajar 1,5 jam, Dito memakai ⅖ waktunya untuk membaca. Sisa waktu dipakai untuk latihan soal. Berapa menit waktu latihannya?",
+      "choices": ["36 menit", "54 menit", "60 menit"],
+      "answer": "54 menit",
+      "explanation": "Total sesi 1,5 × 60 = 90 menit. Bagian latihan adalah ⅗ dari 90 menit, yaitu 54 menit."
+    },
+    {
+      "text": "Bus pertama berangkat pukul 06.50. Bus berikutnya berangkat setiap 0,3 jam. Pukul berapa bus keempat berangkat?",
+      "choices": ["07.44", "07.02", "08.02"],
+      "answer": "07.44",
+      "explanation": "Jarak antarbus adalah 0,3 × 60 = 18 menit. Dari bus pertama ke bus keempat ada tiga selang, total 54 menit. Tambahkan ke 06.50 untuk mendapat 07.44."
+    },
+    {
+      "text": "Gerbang lomba tutup pukul 07.30. Sita berangkat pukul 06.36, naik angkot selama ⅔ jam, lalu berjalan kaki 0,2 jam. Berapa menit selisih waktu tibanya dengan waktu gerbang ditutup?",
+      "choices": ["Terlambat 2 menit", "Tiba tepat saat tutup", "Tiba 2 menit lebih awal"],
+      "answer": "Tiba 2 menit lebih awal",
+      "explanation": "Naik angkot butuh 40 menit dan jalan kaki 12 menit. Setelah 52 menit, Sita tiba pukul 07.28, dua menit sebelum gerbang tutup."
+    }
+  ]
+}
