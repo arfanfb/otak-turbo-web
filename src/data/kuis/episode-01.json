@@ -18,6 +18,108 @@
       "choices": ["Tepat 6 menit", "Lebih dari 6 menit", "Kurang dari 6 menit"],
       "answer": "Kurang dari 6 menit",
       "explanation": "Keran B menambah air yang masuk tiap menit. Volume bak tetap, jadi waktu pengisiannya lebih singkat. Untuk menghitung waktu persisnya, kita juga perlu tahu debit keran B."
+    },
+    {
+      "text": "Beras di dapur perkemahan cukup untuk 40 peserta selama 12 hari. Yang jadi datang hanya 30 peserta. Kalau jatah beras per orang per hari tetap, persediaan itu cukup untuk berapa hari?",
+      "choices": ["9 hari", "15 hari", "16 hari"],
+      "answer": "16 hari",
+      "explanation": "Persediaannya setara dengan 40 × 12 = 480 jatah harian. Untuk 30 peserta, beras cukup selama 480 ÷ 30 = 16 hari."
+    },
+    {
+      "text": "Nisa biasanya gowes ke kampus dalam 40 menit dengan kecepatan rata-rata 18 km/jam. Lewat rute yang sama, berapa menit waktu tempuhnya jika kecepatan rata-ratanya 24 km/jam?",
+      "choices": ["30 menit", "32 menit", "36 menit"],
+      "answer": "30 menit",
+      "explanation": "Jarak ke kampus adalah 18 × (40 ÷ 60) = 12 km. Waktu tempuh baru adalah 12 ÷ 24 = ½ jam, yaitu 30 menit."
+    },
+    {
+      "text": "Panitia konser harus mencetak 720 tiket. Tiga printer mulai bersamaan dan masing-masing mencetak 12 tiket per menit tanpa jeda. Berapa lama sampai semua tiket tercetak?",
+      "choices": ["15 menit", "20 menit", "60 menit"],
+      "answer": "20 menit",
+      "explanation": "Dalam satu menit, ketiga printer mencetak 3 × 12 = 36 tiket. Untuk mencetak 720 tiket, waktunya 720 ÷ 36 = 20 menit."
+    },
+    {
+      "text": "Kedai punya 3,6 liter es teh. Biasanya satu gelas diisi 200 mL. Untuk sesi cicip, satu gelas cukup diisi 150 mL. Berapa gelas tambahan yang bisa dibagikan jika seluruh es teh dituang tanpa sisa?",
+      "choices": ["6 gelas", "18 gelas", "24 gelas"],
+      "answer": "6 gelas",
+      "explanation": "Ada 3.600 mL es teh. Ukuran biasa menghasilkan 3.600 ÷ 200 = 18 gelas, sedangkan ukuran cicip menghasilkan 3.600 ÷ 150 = 24 gelas. Selisihnya 6 gelas."
+    },
+    {
+      "text": "Satu episode podcast berdurasi 48 menit pada kecepatan normal. Kalau diputar dari awal sampai akhir dengan kecepatan 1,5 kali tanpa jeda, berapa menit waktu yang dihemat?",
+      "choices": ["12 menit", "32 menit", "16 menit"],
+      "answer": "16 menit",
+      "explanation": "Waktu mendengar menjadi 48 ÷ 1,5 = 32 menit. Dari durasi awal 48 menit, yang dihemat adalah 48 − 32 = 16 menit."
+    },
+    {
+      "text": "Panitia bazar punya Rp540.000 untuk membeli hadiah. Harga satu hadiah turun dari Rp15.000 menjadi Rp12.000. Dengan anggaran yang sama, berapa hadiah tambahan yang bisa dibeli?",
+      "choices": ["3 hadiah", "9 hadiah", "45 hadiah"],
+      "answer": "9 hadiah",
+      "explanation": "Sebelum harga turun, uangnya cukup untuk 540.000 ÷ 15.000 = 36 hadiah. Sesudahnya bisa membeli 540.000 ÷ 12.000 = 45 hadiah. Tambahannya 9 hadiah."
+    },
+    {
+      "text": "Akuarium perlu tambahan 90 liter air untuk penuh. Selang memasukkan 8 liter per menit, sementara saluran pembuangan mengeluarkan 2 liter per menit. Jika kedua debit tetap, berapa menit lagi akuarium penuh?",
+      "choices": ["9 menit", "12 menit", "15 menit"],
+      "answer": "15 menit",
+      "explanation": "Setiap menit isi akuarium bertambah 8 − 2 = 6 liter. Untuk menambah 90 liter diperlukan 90 ÷ 6 = 15 menit."
+    },
+    {
+      "text": "Rani menyusun 96 foto untuk pameran. Awalnya setiap panel diisi 8 foto, lalu tata letaknya diubah menjadi 12 foto per panel. Berapa panel yang bisa dikosongkan?",
+      "choices": ["4 panel", "8 panel", "12 panel"],
+      "answer": "4 panel",
+      "explanation": "Tata letak awal membutuhkan 96 ÷ 8 = 12 panel. Tata letak baru cukup dengan 96 ÷ 12 = 8 panel. Jadi 4 panel bisa dikosongkan."
+    },
+    {
+      "text": "Ada 186 peserta wisata yang harus berangkat bersamaan. Setiap bus punya 36 kursi penumpang. Berapa kendaraan paling sedikit yang perlu dipesan?",
+      "choices": ["5 kendaraan", "6 kendaraan", "7 kendaraan"],
+      "answer": "6 kendaraan",
+      "explanation": "Lima kendaraan hanya menyediakan 5 × 36 = 180 kursi. Enam peserta masih perlu tempat, sehingga panitia harus memesan kendaraan keenam."
+    },
+    {
+      "text": "Dito menargetkan tamat membaca novel 240 halaman. Selama 4 hari pertama ia membaca 20 halaman per hari. Kalau mulai besok ia membaca 32 halaman per hari, berapa hari lagi sampai tamat?",
+      "choices": ["5 hari", "7 hari", "9 hari"],
+      "answer": "5 hari",
+      "explanation": "Dito sudah membaca 4 × 20 = 80 halaman. Sisanya 240 − 80 = 160 halaman, yang bisa ia selesaikan dalam 160 ÷ 32 = 5 hari lagi."
+    },
+    {
+      "text": "Mira mengunduh berkas 900 MB. Selama 30 detik pertama, lajunya tetap 10 MB per detik. Setelah itu lajunya naik menjadi 15 MB per detik. Berapa lama seluruh unduhan berlangsung?",
+      "choices": ["40 detik", "60 detik", "70 detik"],
+      "answer": "70 detik",
+      "explanation": "Dalam 30 detik pertama sudah terunduh 300 MB. Sisa 600 MB memerlukan 600 ÷ 15 = 40 detik. Durasi seluruhnya 30 + 40 = 70 detik."
+    },
+    {
+      "text": "Pelatih ingin jarak lari pemanasan tetap sama. Di lintasan lama yang panjangnya 80 meter, tim berlari 15 putaran. Di lintasan baru sepanjang 120 meter, berapa putaran yang harus ditempuh?",
+      "choices": ["8 putaran", "10 putaran", "12 putaran"],
+      "answer": "10 putaran",
+      "explanation": "Jarak pemanasan adalah 80 × 15 = 1.200 meter. Di lintasan 120 meter, tim perlu 1.200 ÷ 120 = 10 putaran."
+    },
+    {
+      "text": "Tiga mesin jahit dengan laju yang sama menghasilkan total 96 kantong kain dalam 4 jam. Untuk menghasilkan 160 kantong dalam 5 jam, berapa mesin yang harus beroperasi bersamaan sejak awal?",
+      "choices": ["4 mesin", "5 mesin", "6 mesin"],
+      "answer": "4 mesin",
+      "explanation": "Satu mesin menghasilkan 96 ÷ (3 × 4) = 8 kantong per jam. Dalam 5 jam satu mesin menghasilkan 40 kantong, jadi diperlukan 160 ÷ 40 = 4 mesin."
+    },
+    {
+      "text": "Slot siaran radio berlangsung 30 menit. Enam menit khusus untuk iklan. Penyiar semula memilih lagu berdurasi 3 menit, lalu menggantinya dengan lagu berdurasi 4 menit. Berapa lagu lebih sedikit yang bisa diputar utuh? Abaikan jeda antarlagu.",
+      "choices": ["1 lagu", "2 lagu", "6 lagu"],
+      "answer": "2 lagu",
+      "explanation": "Waktu musik tetap 30 − 6 = 24 menit. Slot itu muat 8 lagu berdurasi 3 menit atau 6 lagu berdurasi 4 menit. Selisihnya 2 lagu."
+    },
+    {
+      "text": "Satu baterai penuh bisa menyalakan 3 lampu panggung berdaya 15 watt per lampu selama 8 jam. Untuk latihan berikutnya dipasang 5 lampu berdaya 12 watt per lampu. Kalau energi yang tersedia sama dan hanya lampu yang memakai daya, berapa lama semuanya bisa menyala?",
+      "choices": ["4 jam", "5 jam", "6 jam"],
+      "answer": "6 jam",
+      "explanation": "Energi baterai setara 3 × 15 × 8 = 360 watt-jam. Lima lampu baru memakai total 5 × 12 = 60 watt. Lama menyala adalah 360 ÷ 60 = 6 jam."
+    },
+    {
+      "text": "Seorang pelari menempuh 1,2 km pertama dengan kecepatan 12 km/jam dan 1,2 km berikutnya dengan kecepatan 8 km/jam. Tanpa berhenti, berapa menit waktu totalnya?",
+      "choices": ["12 menit", "15 menit", "18 menit"],
+      "answer": "15 menit",
+      "explanation": "Bagian pertama memerlukan (1,2 ÷ 12) × 60 = 6 menit. Bagian kedua memerlukan (1,2 ÷ 8) × 60 = 9 menit. Totalnya 15 menit."
+    },
+    {
+      "text": "Toko roti menerima pesanan 90 roti. Oven lama muat 18 roti sekali panggang, oven baru muat 24. Setiap putaran tetap 12 menit meski oven tidak penuh. Jika hanya satu oven dipakai dan waktu bongkar muat diabaikan, berapa menit yang dihemat dengan oven baru?",
+      "choices": ["12 menit", "15 menit", "18 menit"],
+      "answer": "12 menit",
+      "explanation": "Oven lama perlu 90 ÷ 18 = 5 putaran. Oven baru perlu 4 putaran karena 3 putaran baru menghasilkan 72 roti. Selisih satu putaran menghemat 12 menit."
     }
   ]
 }
