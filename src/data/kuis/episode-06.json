@@ -1,0 +1,125 @@
+{
+  "episode": "06",
+  "questions": [
+    {
+      "text": "Empat kursi dinomori dari kiri. Rani di kursi paling kiri, Joko tepat di kanannya, dan Sari di kursi paling kanan. Kursi nomor berapa yang tersisa untuk Tia?",
+      "choices": ["2", "3", "4"],
+      "answer": "3",
+      "explanation": "Rani dan Joko menempati kursi 1 dan 2. Sari di kursi 4. Hanya kursi 3 yang kosong."
+    },
+    {
+      "text": "Dari kiri ke kanan duduk Rani, Joko, Tia, lalu Sari. Jika dihitung dari kanan, Tia urutan keberapa?",
+      "choices": ["Kedua", "Ketiga", "Keempat"],
+      "answer": "Kedua",
+      "explanation": "Mulai dari ujung kanan: Sari pertama dan Tia kedua."
+    },
+    {
+      "text": "Ada sembilan loker sebaris. Loker Sinta nomor 4 dari kiri. Berapa nomor loker yang sama jika dihitung dari kanan mulai dari 1?",
+      "choices": ["4", "5", "6"],
+      "answer": "6",
+      "explanation": "Di kanan loker Sinta ada lima loker. Dari kanan ia mendapat nomor 5 + 1 = 6."
+    },
+    {
+      "text": "Dalam satu barisan foto, Bayu orang kelima dari kiri sekaligus keempat dari kanan. Ada berapa orang dalam barisan?",
+      "choices": ["9 orang", "8 orang", "10 orang"],
+      "answer": "8 orang",
+      "explanation": "Ada empat orang di kiri Bayu dan tiga di kanannya. Totalnya 4 + 1 + 3 = 8 orang."
+    },
+    {
+      "text": "Di rak lurus, buku resep menempati posisi 3 dan atlas posisi 9, keduanya dihitung dari kiri. Setiap posisi terisi satu buku. Ada berapa buku di antara keduanya?",
+      "choices": ["5 buku", "6 buku", "7 buku"],
+      "answer": "5 buku",
+      "explanation": "Posisi di antaranya adalah 4, 5, 6, 7, dan 8. Ada lima buku."
+    },
+    {
+      "text": "Ada tujuh pot berjajar. Pot melati ada tepat di tengah. Pot mawar dua tempat di kiri melati. Pot nomor berapa dari kiri yang berisi mawar?",
+      "choices": ["1", "3", "2"],
+      "answer": "2",
+      "explanation": "Posisi tengah dari tujuh pot adalah 4. Dua tempat ke kiri berarti 4 − 2 = 2."
+    },
+    {
+      "text": "Lima kursi berderet. Eni duduk di kursi kedua dari kanan, lalu bertukar tempat dengan orang di ujung kiri. Di posisi berapa Eni sekarang jika dihitung dari kanan?",
+      "choices": ["Keempat", "Kelima", "Pertama"],
+      "answer": "Kelima",
+      "explanation": "Setelah bertukar, Eni ada di ujung kiri. Pada baris lima kursi, ujung kiri adalah posisi kelima dari kanan."
+    },
+    {
+      "text": "Dari kiri ke kanan ada map biru, merah, hijau, dan kuning. Map merah diambil dari rak, lalu ketiga map tersisa dirapatkan dengan urutan yang sama. Map apa yang sekarang kedua dari kiri?",
+      "choices": ["Hijau", "Biru", "Kuning"],
+      "answer": "Hijau",
+      "explanation": "Setelah merah diambil, urutannya menjadi biru, hijau, kuning. Map hijau berada di tengah."
+    },
+    {
+      "text": "Dalam antrean roti, Dika urutan kesembilan dari depan. Tiga orang di depannya selesai dilayani. Dua orang baru bergabung di belakang Dika. Dika kini urutan keberapa dari depan?",
+      "choices": ["Kedelapan", "Keempat", "Keenam"],
+      "answer": "Keenam",
+      "explanation": "Hanya keluarnya orang di depan yang mengubah urutan Dika dari depan. Posisi barunya 9 − 3 = 6."
+    },
+    {
+      "text": "Di barisan kelas, Hana urutan ketiga dari depan. Ada empat siswa di belakang Hana. Ada berapa siswa dalam barisan itu?",
+      "choices": ["6 siswa", "7 siswa", "8 siswa"],
+      "answer": "7 siswa",
+      "explanation": "Dua siswa di depan, Hana sendiri, dan empat di belakang menghasilkan 2 + 1 + 4 = 7 siswa."
+    },
+    {
+      "text": "Lima botol berbeda disusun dari kiri ke kanan. Botol susu ada di ujung kanan. Botol teh tepat di kiri susu, dan botol air tepat di kiri teh. Botol air berada di posisi berapa dari kiri?",
+      "choices": ["3", "2", "4"],
+      "answer": "3",
+      "explanation": "Susu di posisi 5, teh di posisi 4, dan air di posisi 3."
+    },
+    {
+      "text": "Ada enam kursi bernomor 1–6 dari kiri. Dua kursi ujung dipakai panitia. Kursi 2 dan 4 dipakai tamu. Sepasang kursi mana yang masih kosong?",
+      "choices": ["3 dan 6", "1 dan 5", "3 dan 5"],
+      "answer": "3 dan 5",
+      "explanation": "Panitia memakai 1 dan 6. Sesudah 2 dan 4 terisi, yang tersisa adalah 3 dan 5."
+    },
+    {
+      "text": "Lima pemain berbaris dari kiri ke kanan: Lia, Aji, Nia, Rio, dan Wati. Seluruh urutan dibalik. Siapa yang sekarang tepat di kiri Nia?",
+      "choices": ["Aji", "Rio", "Wati"],
+      "answer": "Rio",
+      "explanation": "Urutan baru adalah Wati, Rio, Nia, Aji, Lia. Tetangga Nia di kiri menjadi Rio."
+    },
+    {
+      "text": "Tujuh bingkai berderet dari kiri ke kanan. Foto laut ada di bingkai 2 dan foto hutan di bingkai 6. Foto gunung berada tepat di tengah jarak keduanya. Bingkai nomor berapa yang berisi foto gunung?",
+      "choices": ["4", "3", "5"],
+      "answer": "4",
+      "explanation": "Posisi 4 berjarak dua tempat dari posisi 2 maupun posisi 6."
+    },
+    {
+      "text": "Tiga kotak dijajarkan dalam satu baris. Kotak hijau harus di kiri kotak putih. Kotak hitam harus di kanan kotak putih. Warna apa yang berada paling kanan?",
+      "choices": ["Putih", "Hijau", "Hitam"],
+      "answer": "Hitam",
+      "explanation": "Urutan satu-satunya adalah hijau, putih, hitam. Jadi kotak hitam paling kanan."
+    },
+    {
+      "text": "Dalam lomba lari tanpa peserta seri, Nanda semula di posisi kelima. Ia menyalip tepat dua pelari di depannya dan tidak disalip siapa pun. Berapa peringkatnya sekarang?",
+      "choices": ["Kedua", "Ketiga", "Keempat"],
+      "answer": "Ketiga",
+      "explanation": "Menyalip dua orang memperbaiki peringkat sebanyak dua posisi, dari kelima menjadi ketiga."
+    },
+    {
+      "text": "Pada rel lurus ada sepuluh gantungan, semuanya terisi. Jas ada di gantungan ketiga dari kiri. Jaket ada di gantungan ketiga dari kanan. Berapa pakaian di antara jas dan jaket?",
+      "choices": ["4 pakaian", "5 pakaian", "6 pakaian"],
+      "answer": "4 pakaian",
+      "explanation": "Gantungan ketiga dari kanan adalah nomor 8 dari kiri. Di antara nomor 3 dan 8 ada nomor 4, 5, 6, dan 7."
+    },
+    {
+      "text": "Enam anak duduk berderet. Dari kiri semula urutannya Ari, Bela, Caca, Danu, Ema, Fani. Bela pindah ke ujung kanan. Yang lain merapat sambil menjaga urutannya. Siapa yang sekarang kedua dari kanan?",
+      "choices": ["Ema", "Bela", "Fani"],
+      "answer": "Fani",
+      "explanation": "Urutan baru Ari, Caca, Danu, Ema, Fani, Bela. Dari kanan, Bela pertama dan Fani kedua."
+    },
+    {
+      "text": "Kursi di aula dinomori dari kiri. Mita semula di kursi ketujuh dari kiri dan kelima dari kanan. Tiga kursi baru ditambahkan di ujung kanan. Tanpa berpindah, Mita menjadi urutan keberapa dari kanan?",
+      "choices": ["Ketujuh", "Kedelapan", "Kesembilan"],
+      "answer": "Kedelapan",
+      "explanation": "Tiga kursi baru semuanya di kanan Mita, sehingga nomor dari kanan bertambah dari 5 menjadi 8."
+    },
+    {
+      "text": "Empat poster dipasang berjajar. Poster seni berada paling kiri. Poster bahasa tepat di kanan poster musik. Poster olahraga paling kanan. Poster mana yang berada kedua dari kiri?",
+      "choices": ["Musik", "Bahasa", "Olahraga"],
+      "answer": "Musik",
+      "explanation": "Seni dan olahraga mengisi posisi 1 dan 4. Dua tempat tengah harus berurutan musik lalu bahasa, jadi musik ada di posisi 2."
+    }
+  ]
+}

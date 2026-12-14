@@ -21,7 +21,9 @@
 }
 .ayu-feature { --scene: url('assets/ayu-bak.webp'); }
 .nia-feature { --scene: url('assets/nia-loket.webp'); }
-.hero.ayu-feature, .hero.nia-feature {
+.mira-feature { --scene: url('assets/mira-pasar.webp'); }
+.sanggar-feature { --scene: url('assets/bangku-sanggar.webp'); }
+.hero:is(.ayu-feature, .nia-feature, .mira-feature, .sanggar-feature) {
   background-color: #24241d;
   background-image: linear-gradient(90deg, #24241d 39%, transparent 75%), var(--scene);
   background-size: 100% 100%, 63% auto;
@@ -30,12 +32,16 @@
 }
 .cover.ayu img { object-position: center 31%; }
 .cover.nia img { object-position: center 38%; }
+.cover.mira img { object-position: center 33%; }
+.cover.sanggar img { object-position: center 54%; }
+.hero.sanggar-feature { background-position: center, right 54%; }
 @media (max-width: 540px) {
-  .hero.ayu-feature, .hero.nia-feature {
+  .hero:is(.ayu-feature, .nia-feature, .mira-feature, .sanggar-feature) {
     background-image: var(--scene);
     background-position: center 29%;
     background-size: cover;
   }
+  .hero.sanggar-feature { background-position: center 54%; }
 }
 @media (min-width: 1024px) {
   .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }

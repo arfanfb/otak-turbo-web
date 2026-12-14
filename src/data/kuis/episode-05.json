@@ -1,0 +1,125 @@
+{
+  "episode": "05",
+  "questions": [
+    {
+      "text": "Mira membeli 1,5 kg salak seharga Rp16.000 per kg dan membayar dengan Rp50.000. Berapa kembaliannya?",
+      "choices": ["Rp24.000", "Rp26.000", "Rp34.000"],
+      "answer": "Rp26.000",
+      "explanation": "Harga salak Rp16.000 + Rp8.000 = Rp24.000. Kurangi dari Rp50.000, maka kembaliannya Rp26.000."
+    },
+    {
+      "text": "Mira masih memegang Rp26.000 setelah belanja. Jika ongkos pulang Rp28.000, berapa uang tambahan yang perlu ia siapkan?",
+      "choices": ["Rp1.000", "Rp3.000", "Rp2.000"],
+      "answer": "Rp2.000",
+      "explanation": "Selisih antara ongkos dan uang Mira adalah Rp28.000 − Rp26.000 = Rp2.000."
+    },
+    {
+      "text": "Di kantin, Arum membeli dua porsi nasi masing-masing Rp13.500 dan segelas teh Rp4.000. Berapa kembalian dari Rp50.000?",
+      "choices": ["Rp19.000", "Rp23.000", "Rp32.500"],
+      "answer": "Rp19.000",
+      "explanation": "Dua porsi nasi Rp27.000. Dengan teh, totalnya Rp31.000 sehingga tersisa Rp19.000."
+    },
+    {
+      "text": "Di koperasi, Seno membayar tiga buku tulis dengan Rp20.000 dan menerima kembalian Rp3.500. Jika harganya sama, berapa harga satu buku?",
+      "choices": ["Rp5.000", "Rp5.500", "Rp6.500"],
+      "answer": "Rp5.500",
+      "explanation": "Uang yang terpakai Rp16.500. Bagi tiga untuk mendapat harga satu buku, yaitu Rp5.500."
+    },
+    {
+      "text": "Satu meter pita berharga Rp8.000. Lala membeli 75 cm dan menyerahkan Rp10.000. Berapa kembaliannya?",
+      "choices": ["Rp4.000", "Rp2.000", "Rp6.000"],
+      "answer": "Rp4.000",
+      "explanation": "75 cm sama dengan ¾ meter, jadi harganya Rp6.000. Kembaliannya Rp4.000."
+    },
+    {
+      "text": "Setelah membayar tiket museum Rp18.000 dan ongkos bus Rp7.500, uang Edo tinggal Rp14.500. Berapa uang yang ia bawa semula?",
+      "choices": ["Rp32.500", "Rp39.500", "Rp40.000"],
+      "answer": "Rp40.000",
+      "explanation": "Tambahkan kembali kedua pengeluaran ke uang yang tersisa. Rp14.500 + Rp18.000 + Rp7.500 = Rp40.000."
+    },
+    {
+      "text": "Nina punya Rp35.000 untuk mencetak foto seharga Rp4.000 per lembar. Ia perlu menyisakan minimal Rp9.000 untuk pulang. Berapa lembar paling banyak yang bisa dicetak?",
+      "choices": ["5 lembar", "6 lembar", "7 lembar"],
+      "answer": "6 lembar",
+      "explanation": "Anggaran cetak Rp26.000. Enam lembar berharga Rp24.000, sedangkan tujuh lembar Rp28.000 dan melampaui anggaran."
+    },
+    {
+      "text": "Sebuah toko menjual satu bolpoin Rp3.500 atau satu paket isi lima Rp15.000. Untuk membeli tepat lima bolpoin, berapa penghematan jika memilih paket?",
+      "choices": ["Rp1.500", "Rp3.500", "Rp2.500"],
+      "answer": "Rp2.500",
+      "explanation": "Lima bolpoin satuan berharga Rp17.500. Selisihnya dengan paket Rp15.000 adalah Rp2.500."
+    },
+    {
+      "text": "Harga kaus Rp80.000 sebelum diskon 15%. Jika dibayar dengan Rp100.000, berapa kembaliannya?",
+      "choices": ["Rp32.000", "Rp20.000", "Rp12.000"],
+      "answer": "Rp32.000",
+      "explanation": "Potongannya Rp12.000 sehingga harga bayar Rp68.000. Kembaliannya Rp32.000."
+    },
+    {
+      "text": "Di kios benih, Diah memilih empat bungkus masing-masing Rp6.000. Kuponnya memotong Rp5.000 dari total belanja. Jika ia menyerahkan Rp25.000, berapa kembaliannya?",
+      "choices": ["Rp1.000", "Rp6.000", "Rp5.000"],
+      "answer": "Rp6.000",
+      "explanation": "Empat bungkus berharga Rp24.000. Setelah kupon, Diah membayar Rp19.000 dan mendapat kembali Rp6.000."
+    },
+    {
+      "text": "Dua orang patungan sama rata membeli buah seharga Rp34.000. Tari lebih dulu membayar dengan Rp50.000 dan menyimpan seluruh kembalian. Berapa yang harus diganti temannya kepada Tari?",
+      "choices": ["Rp8.000", "Rp16.000", "Rp17.000"],
+      "answer": "Rp17.000",
+      "explanation": "Biaya bersih yang ditanggung Tari Rp34.000. Bagian tiap orang adalah Rp34.000 ÷ 2 = Rp17.000."
+    },
+    {
+      "text": "Sebuah nota memuat 2 kg jeruk seharga Rp18.000 per kg dan satu melon. Total nota Rp63.000. Berapa harga melon?",
+      "choices": ["Rp27.000", "Rp45.000", "Rp36.000"],
+      "answer": "Rp27.000",
+      "explanation": "Dua kilogram jeruk berharga Rp36.000. Sisa dari total nota, Rp63.000 − Rp36.000 = Rp27.000, adalah harga melon."
+    },
+    {
+      "text": "Biaya sewa sepeda Rp12.000 per jam. Untuk dua jam, penyewa juga menitipkan jaminan Rp20.000 yang dikembalikan penuh. Berapa uang tunai yang perlu diserahkan di awal untuk membayar sewa dan jaminan?",
+      "choices": ["Rp24.000", "Rp44.000", "Rp32.000"],
+      "answer": "Rp44.000",
+      "explanation": "Sewa dua jam Rp24.000. Saat mengambil sepeda, penyewa menyerahkan Rp24.000 + Rp20.000 = Rp44.000."
+    },
+    {
+      "text": "Susu dijual Rp15.000 per liter. Beni membeli 1,2 liter dan dua roti masing-masing Rp3.500. Jika ia membawa Rp30.000, berapa uang yang tersisa?",
+      "choices": ["Rp7.000", "Rp8.500", "Rp5.000"],
+      "answer": "Rp5.000",
+      "explanation": "Susu Rp18.000 dan roti Rp7.000, jadi totalnya Rp25.000. Sisa uang Beni Rp5.000."
+    },
+    {
+      "text": "Raka membayar belanja Rp37.500 dengan satu lembar Rp50.000. Kasir meminta tambahan Rp2.500 agar kembaliannya bulat. Setelah Raka menambahkannya, berapa kembalian yang diterima?",
+      "choices": ["Rp15.000", "Rp10.000", "Rp12.500"],
+      "answer": "Rp15.000",
+      "explanation": "Total uang yang diserahkan Rp52.500. Dikurangi Rp37.500, kembaliannya Rp15.000."
+    },
+    {
+      "text": "Satu kotak kapur Rp8.000. Pesanan daring mengenakan ongkir tetap Rp6.000 untuk satu pesanan. Dengan Rp38.000, berapa kotak paling banyak yang bisa dibeli sekaligus?",
+      "choices": ["3 kotak", "5 kotak", "4 kotak"],
+      "answer": "4 kotak",
+      "explanation": "Sisihkan ongkir Rp6.000. Sisa Rp32.000 tepat untuk empat kotak."
+    },
+    {
+      "text": "Panitia menyediakan Rp120.000 untuk membeli 12 botol air seharga Rp4.500 per botol. Sisa uang dipakai membeli pisang Rp3.000 per buah. Berapa pisang yang bisa dibeli?",
+      "choices": ["20 buah", "22 buah", "24 buah"],
+      "answer": "22 buah",
+      "explanation": "Air minum menghabiskan Rp54.000. Sisa Rp66.000 cukup untuk Rp66.000 ÷ Rp3.000 = 22 pisang."
+    },
+    {
+      "text": "Toko A menjual 750 g kacang seharga Rp30.000. Toko B menjual 1 kg jenis yang sama seharga Rp42.000. Berapa selisih harga per kg kedua toko?",
+      "choices": ["Rp2.000", "Rp12.000", "Rp4.000"],
+      "answer": "Rp2.000",
+      "explanation": "Harga per kg di toko A adalah Rp30.000 ÷ 0,75 = Rp40.000. Selisih dengan toko B Rp2.000 per kg."
+    },
+    {
+      "text": "Ika membeli dua tiket dewasa dan satu tiket anak. Harga satu tiket anak setengah harga satu tiket dewasa. Totalnya Rp75.000. Berapa harga satu tiket anak?",
+      "choices": ["Rp12.500", "Rp30.000", "Rp15.000"],
+      "answer": "Rp15.000",
+      "explanation": "Satu tiket dewasa setara dua tiket anak. Total harga setara lima tiket anak, jadi satu tiket anak Rp75.000 ÷ 5 = Rp15.000."
+    },
+    {
+      "text": "Tono membeli tiga kotak lampu seharga Rp12.500 per kotak dan menerima kembalian Rp12.500 dari Rp50.000. Ia lalu mengembalikan satu kotak dan mendapat pengembalian penuh untuk kotak itu. Berapa uang tunainya sekarang jika awalnya ia hanya membawa Rp50.000?",
+      "choices": ["Rp12.500", "Rp25.000", "Rp37.500"],
+      "answer": "Rp25.000",
+      "explanation": "Uang di tangan sesudah transaksi Rp12.500. Tambahkan pengembalian satu kotak Rp12.500, hasilnya Rp25.000."
+    }
+  ]
+}

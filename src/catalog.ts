@@ -2,6 +2,8 @@ import episode01Quiz from './data/kuis/episode-01.json';
 import episode02Quiz from './data/kuis/episode-02.json';
 import episode03Quiz from './data/kuis/episode-03.json';
 import episode04Quiz from './data/kuis/episode-04.json';
+import episode05Quiz from './data/kuis/episode-05.json';
+import episode06Quiz from './data/kuis/episode-06.json';
 
 interface Card {
   id: string;
@@ -68,10 +70,28 @@ export const episodes: Episode[] = [
     question: 'Nomor 14 baru selesai di satu loket. Tiap orang dilayani 3 menit tanpa jeda. Kapan Nia yang memegang nomor 18 mulai dilayani?',
     solution: 'Nomor 15, 16, dan 17 dilayani lebih dulu. Nia menunggu 3 × 3 = 9 menit sampai dipanggil. Tambahkan 3 menit untuk layanannya sendiri, jadi Nia selesai pada menit ke-12.',
     file: 'assets/episode-04.mp4', poster: 'assets/nia-loket.webp', duration: 40
+  },
+  {
+    id: '4', kind: 'episode', number: '05', label: 'Episode 05', title: 'Kembalian di Pasar Pagi',
+    topic: 'Aritmetika belanja', cover: 'assets/mira-pasar.webp', coverClass: 'mira',
+    alt: 'Mira membeli salak dari pedagang di pasar pagi',
+    headline: ['Kembaliannya cukup', 'buat ongkos pulang?'],
+    question: 'Mira membayar 1,5 kg salak seharga Rp16.000 per kilo dengan Rp50.000. Cukupkah kembaliannya untuk ongkos Rp25.000?',
+    solution: 'Harga salak 1,5 × Rp16.000 = Rp24.000. Mira menerima Rp26.000 dan masih punya Rp1.000 setelah membayar ongkos. Kalau ongkosnya Rp28.000, Mira kurang Rp2.000.',
+    file: 'assets/episode-05.mp4', poster: 'assets/mira-pasar.webp', duration: 40
+  },
+  {
+    id: '5', kind: 'episode', number: '06', label: 'Episode 06', title: 'Bangku Mana yang Kosong?',
+    topic: 'Penalaran posisi', cover: 'assets/bangku-sanggar.webp', coverClass: 'sanggar',
+    alt: 'Tiga orang duduk di sanggar dengan satu kursi kosong di antara Joko dan Sari',
+    headline: ['Tia kebagian', 'kursi nomor berapa?'],
+    question: 'Empat kursi berderet. Dari kiri layar, Rani duduk paling kiri, Joko persis di kanannya, dan Sari paling kanan. Kursi mana yang tersisa untuk Tia?',
+    solution: 'Dari kiri, kursi 1 ditempati Rani, kursi 2 Joko, dan kursi 4 Sari. Tia mendapat kursi 3. Jika dihitung dari kanan, Sari urutan pertama dan Tia urutan kedua.',
+    file: 'assets/episode-06.mp4', poster: 'assets/bangku-sanggar.webp', duration: 40
   }
 ];
 
-export const quizzes: Quiz[] = [episode01Quiz, episode02Quiz, episode03Quiz, episode04Quiz].map(bank => {
+export const quizzes: Quiz[] = [episode01Quiz, episode02Quiz, episode03Quiz, episode04Quiz, episode05Quiz, episode06Quiz].map(bank => {
   const episode = episodes.find(item => item.number === bank.episode);
   if (!episode || !bank.questions.length) throw new Error('Bank kuis tidak memiliki episode atau soal: ' + bank.episode);
   for (const question of bank.questions) {
