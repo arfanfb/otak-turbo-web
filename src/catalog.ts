@@ -83,4 +83,7 @@ export const quizzes: Quiz[] = [episode01Quiz, episode02Quiz, episode03Quiz, epi
     label: 'Kuis Episode ' + bank.episode, topic: bank.questions.length + ' soal · ' + episode.topic };
 });
 
-export const collection: Story[] = [...episodes, ...quizzes];
+export const collection = episodes.flatMap<Story>(episode => [
+  episode,
+  ...quizzes.filter(quiz => quiz.episode === episode.number)
+]);
