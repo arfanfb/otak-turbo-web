@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { collection, episodes, quizzes } from './catalog';
 import type { Episode, Story } from './catalog';
 import { Header, Footer } from './Layout';
@@ -45,17 +45,33 @@ function durationLabel(seconds: number) {
   return [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, '0')).join(':');
 }
 
+const cardsPerPage = 16;
+
 function Collection({ onOpen }: { onOpen: OpenStory }) {
   const [filter, setFilter] = useState<Story['kind'] | 'semua'>('semua');
-  const visible = collection.filter(story => filter === 'semua' || story.kind === filter);
+  const [page, setPage] = useState(1);
+  const heading = useRef<HTMLHeadingElement>(null);
+  const filtered = collection.filter(story => filter === 'semua' || story.kind === filter);
+  const pageCount = Math.ceil(filtered.length / cardsPerPage);
+  const start = (page - 1) * cardsPerPage;
+  const visible = filtered.slice(start, start + cardsPerPage);
+
+  function changePage(next: number) {
+    setPage(next);
+    heading.current?.focus({ preventScroll: true });
+    heading.current?.scrollIntoView({ block: 'start' });
+  }
   return (
     <section className="wrap collection" id="koleksi">
       <div className="eyebrow section-kicker"><i /> Studio animasi edukasi</div>
       <div className="section-row">
-        <h2>Koleksi cerita<span>.</span></h2>
+        <h2 ref={heading} tabIndex={-1}>Koleksi cerita<span>.</span></h2>
         <div className="filters" role="group" aria-label="Filter koleksi">
           {filters.map(option => <button key={option.value} aria-pressed={filter === option.value}
-            data-filter={option.value} onClick={() => setFilter(option.value)}>{option.label}</button>)}
+            data-filter={option.value} onClick={() => {
+              setFilter(option.value);
+              setPage(1);
+            }}>{option.label}</button>)}
         </div>
       </div>
       <div className="cards">
@@ -75,6 +91,11 @@ function Collection({ onOpen }: { onOpen: OpenStory }) {
             : <button className="card" key={story.id} data-kind={story.kind} data-open={story.id} onClick={() => onOpen(story)}>{contents}</button>;
         })}
       </div>
+      {pageCount > 1 && <nav className="collection-pager" aria-label="Halaman koleksi cerita">
+        <button disabled={page === 1} onClick={() => changePage(page - 1)}>Sebelumnya</button>
+        <span role="status">Halaman {page} dari {pageCount}</span>
+        <button disabled={page === pageCount} onClick={() => changePage(page + 1)}>Berikutnya</button>
+      </nav>}
     </section>
   );
 }
