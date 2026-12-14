@@ -1,0 +1,125 @@
+{
+  "episode": "03",
+  "questions": [
+    {
+      "text": "Keran merah bisa mengisi bak Ayu dari kosong dalam 6 menit. Keran biru butuh 12 menit. Kalau keduanya dibuka bersamaan dengan debit tetap, bak penuh dalam berapa menit?",
+      "choices": ["3 menit", "4 menit", "9 menit"],
+      "answer": "4 menit",
+      "explanation": "Dalam satu menit, merah mengisi 2/12 bak dan biru 1/12 bak. Totalnya 3/12 atau ¼ bak per menit. Satu bak penuh dalam 4 menit."
+    },
+    {
+      "text": "Bak Ayu sudah setengah penuh. Sekarang hanya keran biru yang menyala. Keran ini biasanya mengisi satu bak kosong dalam 12 menit dengan debit tetap. Berapa menit lagi sampai penuh?",
+      "choices": ["6 menit", "8 menit", "12 menit"],
+      "answer": "6 menit",
+      "explanation": "Yang perlu diisi tinggal ½ bak. Waktunya ½ × 12 = 6 menit."
+    },
+    {
+      "text": "Dua dispenser mengisi satu wadah minuman. Dispenser pertama mengalirkan 3 liter per menit dan yang kedua 2 liter per menit. Berapa liter terkumpul dalam 7 menit tanpa tumpah?",
+      "choices": ["21 liter", "28 liter", "35 liter"],
+      "answer": "35 liter",
+      "explanation": "Setiap menit ada 3 + 2 = 5 liter yang masuk. Dalam 7 menit terkumpul 5 × 7 = 35 liter."
+    },
+    {
+      "text": "Ira punya dua printer. Printer A mencetak 12 label per menit dan B mencetak 8 label per menit. Mereka membagi pekerjaan tanpa mencetak label yang sama. Berapa menit untuk mencetak 180 label?",
+      "choices": ["9 menit", "12 menit", "15 menit"],
+      "answer": "9 menit",
+      "explanation": "Kedua printer menghasilkan 20 label per menit. Waktu yang dibutuhkan adalah 180 ÷ 20 = 9 menit."
+    },
+    {
+      "text": "Kolam berisi 150 liter air. Pompa membuang 18 liter per menit, sementara selang menambahkan 3 liter per menit. Jika alirannya tetap, kapan kolam kosong?",
+      "choices": ["7 menit", "10 menit", "12 menit"],
+      "answer": "10 menit",
+      "explanation": "Air berkurang 18 − 3 = 15 liter tiap menit. Untuk menghabiskan 150 liter diperlukan 10 menit."
+    },
+    {
+      "text": "Toko roti perlu mengemas 96 roti. Sari mengemas 6 roti per menit. Setelah 4 menit bekerja sendiri, Bima ikut mengemas 3 roti per menit. Berapa menit lagi sejak Bima bergabung sampai semua roti terkemas?",
+      "choices": ["8 menit", "12 menit", "16 menit"],
+      "answer": "8 menit",
+      "explanation": "Sari sudah mengemas 24 roti. Sisa 72 roti dikerjakan dengan laju 9 roti per menit. Jadi perlu 8 menit lagi."
+    },
+    {
+      "text": "Dua saluran mengisikan air hujan ke drum. Saluran A membawa 900 mL per menit dan B membawa 0,6 liter per menit. Jika drum awalnya kosong, berapa menit untuk mengumpulkan 12 liter?",
+      "choices": ["6 menit", "10 menit", "8 menit"],
+      "answer": "8 menit",
+      "explanation": "Samakan satuan dulu. Sebanyak 900 mL sama dengan 0,9 liter. Laju total 1,5 liter per menit, sehingga 12 ÷ 1,5 = 8 menit."
+    },
+    {
+      "text": "Satu tim menyortir satu kiriman buku dalam 8 jam. Tim lain bisa menyortir kiriman sebesar itu dalam 24 jam. Kalau keduanya membagi satu kiriman tanpa tumpang tindih dengan laju tetap, berapa jam sampai selesai?",
+      "choices": ["4 jam", "6 jam", "16 jam"],
+      "answer": "6 jam",
+      "explanation": "Dalam satu jam tim pertama menyelesaikan 3/24 kiriman dan tim kedua 1/24 kiriman. Totalnya 4/24 atau ⅙ kiriman per jam."
+    },
+    {
+      "text": "Dalam 5 menit, dua mesin penggulung bersama-sama menggulung 70 meter kain. Mesin pertama menggulung 8 meter per menit. Berapa laju mesin kedua jika keduanya bekerja tetap?",
+      "choices": ["6 meter per menit", "8 meter per menit", "14 meter per menit"],
+      "answer": "6 meter per menit",
+      "explanation": "Laju gabungan adalah 70 ÷ 5 = 14 meter per menit. Mesin kedua menyumbang 14 − 8 = 6 meter per menit."
+    },
+    {
+      "text": "Dua pompa biasa mengisi tandon kosong dalam 15 menit saat bekerja bersama. Pompa A sendiri membutuhkan 20 menit. Berapa menit yang dibutuhkan pompa B jika bekerja sendiri dengan debit tetap?",
+      "choices": ["35 menit", "45 menit", "60 menit"],
+      "answer": "60 menit",
+      "explanation": "Per menit, B mengisi 1/15 − 1/20 = 4/60 − 3/60 = 1/60 tandon. B perlu 60 menit untuk satu tandon."
+    },
+    {
+      "text": "Relawan menyiapkan paket alat tulis. Satu meja menghasilkan 5 paket per menit, meja lain 7 paket per menit. Keduanya bekerja 6 menit, lalu berhenti 3 menit. Berapa paket siap dibagikan pada akhir jeda?",
+      "choices": ["72 paket", "84 paket", "108 paket"],
+      "answer": "72 paket",
+      "explanation": "Selama bekerja mereka menghasilkan 12 × 6 = 72 paket. Selama jeda jumlah paket tetap."
+    },
+    {
+      "text": "Bak penampung berkapasitas 120 liter sudah berisi 30 liter. Dua selang memasukkan air dengan debit 7 dan 3 liter per menit. Mana yang lebih dulu, bak penuh atau alarm berbunyi 10 menit lagi?",
+      "choices": ["Bersamaan", "Bak penuh 1 menit lebih dulu", "Alarm berbunyi 2 menit lebih dulu"],
+      "answer": "Bak penuh 1 menit lebih dulu",
+      "explanation": "Ruang kosongnya 90 liter. Dengan laju 10 liter per menit, bak penuh dalam 9 menit. Alarm berbunyi pada menit ke-10."
+    },
+    {
+      "text": "Dua pemindai bekerja bersamaan pada berkas yang berbeda. Pemindai A memindai 4 halaman per menit dan B 6 halaman per menit. Setelah 5 menit, B berhenti. Berapa menit total untuk memindai 78 halaman?",
+      "choices": ["7 menit", "12 menit", "17 menit"],
+      "answer": "12 menit",
+      "explanation": "Dalam 5 menit pertama selesai 50 halaman. Sisa 28 halaman perlu 7 menit dengan A saja. Totalnya 5 + 7 = 12 menit."
+    },
+    {
+      "text": "Penggilingan desa menargetkan 240 kg beras dalam 4 jam. Mesin lama menghasilkan 36 kg per jam. Berapa laju minimum mesin tambahan agar target tercapai jika kedua mesin bekerja sejak awal?",
+      "choices": ["24 kg per jam", "36 kg per jam", "60 kg per jam"],
+      "answer": "24 kg per jam",
+      "explanation": "Target memerlukan 240 ÷ 4 = 60 kg per jam. Mesin tambahan perlu menghasilkan paling sedikit 60 − 36 = 24 kg per jam."
+    },
+    {
+      "text": "Dua pelukis mengecat bagian dinding yang berbeda. Laju mereka 3 m² dan 5 m² per jam. Mereka bekerja bersama selama 90 menit. Berapa luas yang selesai dicat?",
+      "choices": ["8 m²", "10 m²", "12 m²"],
+      "answer": "12 m²",
+      "explanation": "Ubah 90 menit menjadi 1,5 jam. Laju gabungan 8 m² per jam, jadi luas yang selesai 8 × 1,5 = 12 m²."
+    },
+    {
+      "text": "Dua lumbung mengirim jagung ke gudang melalui ban berjalan. Ban A membawa 9 kg per menit dan ban B 6 kg per menit. Berapa bagian dari total jagung yang berasal dari A selama keduanya menyala bersama?",
+      "choices": ["⅖ bagian", "⅗ bagian", "⅔ bagian"],
+      "answer": "⅗ bagian",
+      "explanation": "Dari setiap 15 kg yang masuk, 9 kg berasal dari A. Pecahan 9/15 disederhanakan menjadi ⅗."
+    },
+    {
+      "text": "Sebuah drum kosong diisi dengan dua selang secara bergantian. Selang A mengalir 6 liter per menit selama 3 menit, lalu dimatikan. Selang B mengalir 4 liter per menit selama 2 menit. Berapa liter yang terkumpul?",
+      "choices": ["26 liter", "30 liter", "50 liter"],
+      "answer": "26 liter",
+      "explanation": "A memasukkan 18 liter, lalu B memasukkan 8 liter. Jumlahnya 26 liter."
+    },
+    {
+      "text": "Di koperasi, dua mesin dapat membungkus 300 sabun dalam 10 menit jika dinyalakan bersama. Kalau target dinaikkan menjadi 450 sabun dengan laju yang sama, berapa menit tambahan setelah 300 sabun pertama selesai?",
+      "choices": ["3 menit", "15 menit", "5 menit"],
+      "answer": "5 menit",
+      "explanation": "Kedua mesin menghasilkan 30 sabun per menit. Tambahan 150 sabun memerlukan 150 ÷ 30 = 5 menit."
+    },
+    {
+      "text": "Dua selang bersama-sama memasukkan 16 liter air per menit ke sebuah bak. Ada kebocoran dengan debit tetap. Setelah 5 menit, isi bak hanya bertambah 65 liter. Berapa debit kebocorannya?",
+      "choices": ["2 liter per menit", "3 liter per menit", "13 liter per menit"],
+      "answer": "3 liter per menit",
+      "explanation": "Air yang benar-benar bertambah per menit adalah 65 ÷ 5 = 13 liter. Selisih 16 − 13 = 3 liter per menit keluar lewat kebocoran."
+    },
+    {
+      "text": "Dua konter membagikan total 120 gelang festival. Selama 4 menit pertama hanya konter A yang buka dengan laju 10 gelang per menit. Konter B kemudian buka dengan laju yang sama. Berapa menit yang dihemat dibandingkan jika hanya A yang buka dari awal sampai akhir?",
+      "choices": ["4 menit", "6 menit", "8 menit"],
+      "answer": "4 menit",
+      "explanation": "A sendiri memerlukan 12 menit. Setelah 4 menit, tersisa 80 gelang. Dua konter menyelesaikannya dalam 4 menit lagi. Total 8 menit, sehingga hemat 4 menit."
+    }
+  ]
+}

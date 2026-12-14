@@ -1,0 +1,125 @@
+{
+  "episode": "04",
+  "questions": [
+    {
+      "text": "Nia memegang nomor 18 di satu loket. Nomor 14 baru selesai. Semua nomor dilayani berurutan tanpa jeda, masing-masing 3 menit. Berapa menit lagi sampai Nia mulai dilayani?",
+      "choices": ["6 menit", "9 menit", "12 menit"],
+      "answer": "9 menit",
+      "explanation": "Sebelum Nia, ada nomor 15, 16, dan 17. Waktu menunggunya 3 × 3 = 9 menit."
+    },
+    {
+      "text": "Saat nomor 14 selesai, Nia menunggu nomor 15, 16, dan 17 di satu loket. Nia nomor 18. Sejak nomor 14 selesai, berapa menit sampai Nia sendiri selesai jika tiap layanan tepat 3 menit tanpa jeda?",
+      "choices": ["9 menit", "15 menit", "12 menit"],
+      "answer": "12 menit",
+      "explanation": "Tiga orang di depan Nia perlu 9 menit. Tambahkan 3 menit untuk layanan Nia sendiri, sehingga totalnya 12 menit."
+    },
+    {
+      "text": "Di kantin, nomor 21 baru selesai dan nomor 22 langsung dipanggil. Riko memegang nomor 22. Jika satu pesanan butuh 4 menit, berapa lama Riko harus menunggu sebelum mulai dilayani?",
+      "choices": ["0 menit", "1 menit", "4 menit"],
+      "answer": "0 menit",
+      "explanation": "Riko berada tepat setelah pesanan yang selesai. Ia mulai sekarang. Empat menit adalah waktu menyiapkan pesanannya."
+    },
+    {
+      "text": "Di perpustakaan, nomor 30 baru mulai dilayani pukul 10.12. Nomor berurutan dan tiap peminjam tepat 2 menit di loket tanpa jeda. Pukul berapa nomor 34 mulai dilayani?",
+      "choices": ["10.18", "10.20", "10.22"],
+      "answer": "10.20",
+      "explanation": "Nomor 30, 31, 32, dan 33 masing-masing memerlukan 2 menit sebelum nomor 34 mulai. Tambahkan 8 menit ke pukul 10.12."
+    },
+    {
+      "text": "Foto peserta dicetak satu per satu. Sebelum foto Dita, tiga cetakan masing-masing masih butuh 2, 4, dan 3 menit. Cetakan Dita sendiri perlu 5 menit. Kapan cetakan Dita selesai dari sekarang?",
+      "choices": ["9 menit lagi", "12 menit lagi", "14 menit lagi"],
+      "answer": "14 menit lagi",
+      "explanation": "Tiga cetakan di depan Dita membutuhkan 9 menit. Tambahkan 5 menit untuk mencetak fotonya, jadi 14 menit."
+    },
+    {
+      "text": "Lani berdiri di urutan keenam dari depan pada barisan masuk museum. Dua orang di depannya keluar dari barisan. Berapa orang yang sekarang masih di depan Lani?",
+      "choices": ["3 orang", "4 orang", "5 orang"],
+      "answer": "3 orang",
+      "explanation": "Semula ada lima orang di depan Lani. Setelah dua keluar, tersisa tiga orang."
+    },
+    {
+      "text": "Pelatih mengatur satu lintasan renang untuk tes bergiliran. Ada dua atlet sebelum Fikri, masing-masing berenang 4 menit. Setiap pergantian atlet butuh 1 menit. Jika atlet pertama mulai sekarang, kapan Fikri mulai?",
+      "choices": ["8 menit lagi", "10 menit lagi", "11 menit lagi"],
+      "answer": "10 menit lagi",
+      "explanation": "Dua atlet berenang selama 8 menit. Ada dua kali pergantian sebelum Fikri mulai, sehingga totalnya 10 menit."
+    },
+    {
+      "text": "Mesin parkir sedang melayani satu mobil yang masih perlu 40 detik. Tepat di belakangnya ada dua mobil sebelum mobil Lia. Masing-masing butuh 30 detik. Berapa lama sampai mobil Lia mulai dilayani tanpa jeda?",
+      "choices": ["1 menit", "1 menit 10 detik", "1 menit 40 detik"],
+      "answer": "1 menit 40 detik",
+      "explanation": "Tunggu sisa 40 detik dan dua layanan penuh selama 60 detik. Totalnya 100 detik atau 1 menit 40 detik."
+    },
+    {
+      "text": "Di pangkas rambut, Danu mulai dilayani pukul 15.26 setelah menunggu 18 menit sejak datang. Pukul berapa ia datang?",
+      "choices": ["15.08", "15.18", "15.44"],
+      "answer": "15.08",
+      "explanation": "Mundur 18 menit dari pukul 15.26 menghasilkan 15.08. Lama potong rambutnya sendiri tidak masuk waktu tunggu."
+    },
+    {
+      "text": "Ada dua meja pendaftaran dengan satu antrean bersama. Kedua meja mulai melayani peserta 1 dan 2 pukul 08.00. Tiap layanan tepat 5 menit tanpa jeda. Pukul berapa peserta 7 mulai dilayani?",
+      "choices": ["08.10", "08.20", "08.15"],
+      "answer": "08.15",
+      "explanation": "Peserta 3–4 mulai 08.05, peserta 5–6 mulai 08.10, lalu peserta 7–8 mulai 08.15."
+    },
+    {
+      "text": "Bioskop membuka pintu pukul 18.00 dan mengizinkan lima orang masuk sekaligus. Kelompok berikutnya masuk tiap 2 menit. Jika Arum urutan ke-16, pukul berapa ia masuk?",
+      "choices": ["18.04", "18.06", "18.08"],
+      "answer": "18.06",
+      "explanation": "Urutan 1–5 masuk saat pintu dibuka. Urutan 16 termasuk kelompok keempat, tiga selang kemudian. Tiga kali 2 menit menghasilkan pukul 18.06."
+    },
+    {
+      "text": "Nomor 51 baru selesai dilayani. Nomor 52 sampai 57 dipanggil berurutan sebelum nomor 58 milik Tari. Dua nomor di antaranya absen dan langsung dilewati. Jika satu layanan butuh 3 menit, kapan Tari mulai?",
+      "choices": ["12 menit lagi", "15 menit lagi", "18 menit lagi"],
+      "answer": "12 menit lagi",
+      "explanation": "Ada enam nomor dari 52 sampai 57. Empat orang hadir, jadi Tari menunggu 4 × 3 = 12 menit."
+    },
+    {
+      "text": "Satu printer mulai mencetak pesanan pertama pukul 09.55. Sebelum poster Yuni, ada tiga pesanan yang masing-masing perlu 7 menit. Setelah pesanan kedua, mesin berhenti 4 menit untuk ganti tinta. Kapan poster Yuni mulai dicetak?",
+      "choices": ["10.16", "10.24", "10.20"],
+      "answer": "10.20",
+      "explanation": "Tiga pesanan memakan 21 menit. Dengan jeda 4 menit, waktu tunggu 25 menit. Dari pukul 09.55, hasilnya 10.20."
+    },
+    {
+      "text": "Di satu loket, nomor 40 baru selesai. Aldi mulai dilayani tepat 15 menit kemudian. Jika nomor berurutan, tiap orang perlu 3 menit, dan tidak ada jeda, berapa nomor Aldi?",
+      "choices": ["45", "46", "47"],
+      "answer": "46",
+      "explanation": "Dalam 15 menit, lima orang selesai dilayani, yaitu nomor 41 sampai 45. Aldi mendapat giliran berikutnya, nomor 46."
+    },
+    {
+      "text": "Dalam satu barisan latihan, Wira urutan ke-7 dari depan dan ke-5 dari belakang. Berapa orang dalam barisan itu?",
+      "choices": ["11 orang", "12 orang", "13 orang"],
+      "answer": "11 orang",
+      "explanation": "Ada 6 orang di depan Wira dan 4 di belakangnya. Totalnya 6 + 1 + 4 = 11 orang."
+    },
+    {
+      "text": "Loket tiket mulai melayani orang pertama pukul 12.00. Setiap layanan tepat 4 menit dan langsung disusul layanan berikutnya. Paling banyak berapa orang yang sudah selesai dilayani tepat pukul 12.30?",
+      "choices": ["6 orang", "8 orang", "7 orang"],
+      "answer": "7 orang",
+      "explanation": "Tujuh layanan selesai dalam 28 menit. Orang kedelapan masih dilayani pukul 12.30 dan baru selesai pukul 12.32."
+    },
+    {
+      "text": "Rina boleh memilih satu dari dua antrean. Di loket A ada 3 orang sebelum Rina, masing-masing butuh 4 menit. Di loket B ada 5 orang, masing-masing butuh 2 menit. Kedua loket baru mulai sekarang. Di mana giliran Rina mulai lebih cepat?",
+      "choices": ["Loket A, lebih cepat 2 menit", "Loket B, lebih cepat 2 menit", "Keduanya sama cepat"],
+      "answer": "Loket B, lebih cepat 2 menit",
+      "explanation": "Waktu tunggu A adalah 12 menit dan B adalah 10 menit. Di B, Rina mulai dilayani 2 menit lebih awal."
+    },
+    {
+      "text": "Dua bilik foto memakai satu antrean. Dari sekarang bilik A akan kosong dalam 2 menit dan bilik B dalam 4 menit. Tono urutan kedua di antrean. Jika tiap sesi baru berlangsung 5 menit, kapan Tono mulai berfoto?",
+      "choices": ["4 menit lagi", "5 menit lagi", "7 menit lagi"],
+      "answer": "4 menit lagi",
+      "explanation": "Orang pertama masuk ke A pada menit ke-2 dan memakai A sampai menit ke-7. B kosong lebih dulu pada menit ke-4, sehingga Tono masuk ke B."
+    },
+    {
+      "text": "Di klinik, pasien bernomor 8 mulai diperiksa pukul 23.52. Nomor 9 dan 10 dilayani sesudahnya tanpa jeda. Jika tiap pemeriksaan 6 menit, kapan nomor 10 selesai?",
+      "choices": ["00.04 keesokan hari", "00.10 keesokan hari", "00.16 keesokan hari"],
+      "answer": "00.10 keesokan hari",
+      "explanation": "Sejak nomor 8 mulai sampai nomor 10 selesai ada tiga pemeriksaan. Tambahkan 18 menit ke pukul 23.52 untuk mendapat 00.10."
+    },
+    {
+      "text": "Satu perahu wisata memuat 8 penumpang. Keberangkatan pertama pukul 07.00, lalu setiap 15 menit. Penumpang naik sesuai urutan. Jika dua orang di depan Sita batal dan Sita semula urutan ke-26, pukul berapa perahunya berangkat?",
+      "choices": ["07.15", "07.45", "07.30"],
+      "answer": "07.30",
+      "explanation": "Sita maju ke urutan 24. Urutan 17–24 ikut keberangkatan ketiga, dua selang setelah 07.00. Jadi perahunya berangkat pukul 07.30."
+    }
+  ]
+}

@@ -16,7 +16,7 @@ function Featured({ onOpen }: { onOpen: OpenStory }) {
   const quiz = quizzes.find(item => item.episode === episode.number);
   const step = (delta: number) => setIndex(current => (current + delta + episodes.length) % episodes.length);
   return (
-    <section className={episode.coverClass === 'radio' ? 'hero radio-feature' : 'hero'} id="pilihan" aria-label="Episode pilihan">
+    <section className={`hero ${episode.coverClass}-feature`} id="pilihan" aria-label="Episode pilihan">
       <div className="wrap hero-inner">
         <div className="hero-copy" aria-live="polite">
           <div className="eyebrow featured"><i /> Episode pilihan <b> / </b><span id="hero-number">{episode.number}</span></div>
