@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite';
-import { pageHtml } from './src/document';
+import { currentPage, pageHtml } from './src/document';
 
 export default defineConfig(({ command, mode }) => ({
   base: './',
@@ -10,7 +10,7 @@ export default defineConfig(({ command, mode }) => ({
     transformIndexHtml: {
       order: 'pre',
       handler(_html, context) {
-        return pageHtml(context.path.endsWith('/panduan.html'), '', '<script type="module" src="/src/dev.tsx"></script>');
+        return pageHtml(currentPage(context.path), '', '<script type="module" src="/src/dev.tsx"></script>');
       }
     }
   }] : [],

@@ -4,6 +4,8 @@ import episode03Quiz from './data/kuis/episode-03.json';
 import episode04Quiz from './data/kuis/episode-04.json';
 import episode05Quiz from './data/kuis/episode-05.json';
 import episode06Quiz from './data/kuis/episode-06.json';
+import episode07Quiz from './data/kuis/episode-07.json';
+import episode08Quiz from './data/kuis/episode-08.json';
 
 interface Card {
   id: string;
@@ -26,10 +28,17 @@ export interface Episode extends Card {
   duration: number;
 }
 
+export interface QuizQuestion {
+  text: string;
+  choices: string[];
+  answer: string;
+  explanation: string;
+}
+
 export interface Quiz extends Card {
   kind: 'kuis';
   episode: string;
-  questions: { text: string; choices: string[]; answer: string; explanation: string }[];
+  questions: QuizQuestion[];
 }
 
 export type Story = Episode | Quiz;
@@ -88,17 +97,44 @@ export const episodes: Episode[] = [
     question: 'Empat kursi berderet. Dari kiri layar, Rani duduk paling kiri, Joko persis di kanannya, dan Sari paling kanan. Kursi mana yang tersisa untuk Tia?',
     solution: 'Dari kiri, kursi 1 ditempati Rani, kursi 2 Joko, dan kursi 4 Sari. Tia mendapat kursi 3. Jika dihitung dari kanan, Sari urutan pertama dan Tia urutan kedua.',
     file: 'assets/episode-06.mp4', poster: 'assets/bangku-sanggar.webp', duration: 40
+  },
+  {
+    id: '6', kind: 'episode', number: '07', label: 'Episode 07', title: 'Berapa Lama Menunggu?',
+    topic: 'Median waktu tunggu', cover: 'assets/bima-klinik.webp', coverClass: 'klinik',
+    alt: 'Bima memegang karcis di depan Maya di loket klinik',
+    headline: ['Median waktu tunggunya', 'enam atau dua belas menit?'],
+    question: 'Lima pasien sebelum Bima menunggu 8, 3, 12, 6, dan 4 menit. Berapa mediannya?',
+    solution: 'Urutkan menjadi 3, 4, 6, 8, dan 12 menit. Angka di posisi ketiga adalah 6 menit. Kalau 12 berubah menjadi 20, angka di tengah tetap 6.',
+    file: 'assets/episode-07.mp4', poster: 'assets/bima-klinik.webp', duration: 40
+  },
+  {
+    id: '7', kind: 'episode', number: '08', label: 'Episode 08', title: 'Rute Sepeda di Peta Saku',
+    topic: 'Skala peta', cover: 'assets/raka-peta.webp', coverClass: 'peta',
+    alt: 'Raka menunjuk peta di atas meja di samping sepeda',
+    headline: ['Enam senti di peta,', 'berapa kilometer?'],
+    question: 'Rute Raka sepanjang 6 cm di peta berskala 1:50.000. Berapa jarak sebenarnya, 3 km atau 30 km?',
+    solution: 'Pada skala ini, 1 cm mewakili 50.000 cm atau 500 meter. Jadi 6 × 500 = 3.000 meter atau 3 km. Rute 4 cm pada skala yang sama berarti 2 km.',
+    file: 'assets/episode-08.mp4', poster: 'assets/raka-peta.webp', duration: 40
   }
 ];
 
-export const quizzes: Quiz[] = [episode01Quiz, episode02Quiz, episode03Quiz, episode04Quiz, episode05Quiz, episode06Quiz].map(bank => {
-  const episode = episodes.find(item => item.number === bank.episode);
-  if (!episode || !bank.questions.length) throw new Error('Bank kuis tidak memiliki episode atau soal: ' + bank.episode);
-  for (const question of bank.questions) {
+export function validateQuestions(questions: QuizQuestion[]) {
+  if (!questions.length) throw new Error('Bank kuis kosong.');
+  for (const question of questions) {
     if (question.choices.length < 2 || new Set(question.choices).size !== question.choices.length || !question.choices.includes(question.answer)) {
       throw new Error('Periksa pilihan dan kunci kuis: ' + question.text);
     }
   }
+  return questions;
+}
+
+export const quizzes: Quiz[] = [
+  episode01Quiz, episode02Quiz, episode03Quiz, episode04Quiz, episode05Quiz, episode06Quiz,
+  episode07Quiz, episode08Quiz
+].map(bank => {
+  const episode = episodes.find(item => item.number === bank.episode);
+  if (!episode) throw new Error('Bank kuis tidak memiliki episode: ' + bank.episode);
+  validateQuestions(bank.questions);
   return { ...episode, ...bank, id: 'kuis-episode-' + bank.episode, kind: 'kuis',
     label: 'Kuis Episode ' + bank.episode, topic: bank.questions.length + ' soal · ' + episode.topic };
 });

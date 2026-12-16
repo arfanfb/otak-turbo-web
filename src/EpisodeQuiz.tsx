@@ -1,7 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Quiz } from './catalog';
 
+type QuizPanelData = Pick<Quiz, 'id' | 'title' | 'topic' | 'questions'>;
+
 export function EpisodeQuiz({ quiz }: { quiz: Quiz }) {
+  return <QuizPanel quiz={quiz} label={`Kuis Episode ${quiz.episode} / TIU CPNS`} />;
+}
+
+export function QuizPanel({ quiz, label }: { quiz: QuizPanelData; label: string }) {
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<string[]>([]);
   const question = quiz.questions[index];
@@ -24,7 +30,7 @@ export function EpisodeQuiz({ quiz }: { quiz: Quiz }) {
   return <section className="quiz-section" id={quiz.id} aria-labelledby={quiz.id + '-title'} tabIndex={-1}>
     <div className="wrap quiz-layout">
       <div className="quiz-intro">
-        <div className="eyebrow section-kicker"><i /> Kuis Episode {quiz.episode} / TIU CPNS</div>
+        <div className="eyebrow section-kicker"><i /> {label}</div>
         <h2 id={quiz.id + '-title'}>{quiz.title}</h2>
         <p>{quiz.topic}</p>
       </div>

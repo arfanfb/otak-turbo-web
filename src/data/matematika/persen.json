@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Berapa 12,5% dari 240?",
+    "choices": [
+      "60",
+      "30",
+      "24"
+    ],
+    "answer": "30",
+    "explanation": "12,5% sama dengan seperdelapan. Jadi 240 ÷ 8 = 30."
+  },
+  {
+    "text": "Berapa 12,5% dari 360?",
+    "choices": [
+      "36",
+      "90",
+      "45"
+    ],
+    "answer": "45",
+    "explanation": "12,5% sama dengan seperdelapan. Jadi 360 ÷ 8 = 45."
+  },
+  {
+    "text": "Berapa 12,5% dari 96?",
+    "choices": [
+      "12",
+      "9",
+      "24"
+    ],
+    "answer": "12",
+    "explanation": "12,5% sama dengan seperdelapan. Jadi 96 ÷ 8 = 12."
+  },
+  {
+    "text": "Berapa 12,5% dari 560?",
+    "choices": [
+      "140",
+      "70",
+      "56"
+    ],
+    "answer": "70",
+    "explanation": "12,5% sama dengan seperdelapan. Jadi 560 ÷ 8 = 70."
+  },
+  {
+    "text": "Berapa 12,5% dari 280?",
+    "choices": [
+      "28",
+      "70",
+      "35"
+    ],
+    "answer": "35",
+    "explanation": "12,5% sama dengan seperdelapan. Jadi 280 ÷ 8 = 35."
+  },
+  {
+    "text": "Pecahan mana yang setara dengan 12,5%?",
+    "choices": [
+      "⅛",
+      "¼",
+      "¹⁄₁₂"
+    ],
+    "answer": "⅛",
+    "explanation": "12,5% = 12,5/100 = 1/8. Delapan bagian 12,5% membentuk 100%."
+  },
+  {
+    "text": "Diskon 12,5% dari Rp160.000. Berapa yang harus dibayar?",
+    "choices": [
+      "120.000 rupiah",
+      "140.000 rupiah",
+      "20.000 rupiah"
+    ],
+    "answer": "140.000 rupiah",
+    "explanation": "Diskon Rp160.000 ÷ 8 = Rp20.000. Harga dibayar Rp160.000 − Rp20.000 = Rp140.000."
+  },
+  {
+    "text": "Jika 12,5% dari suatu bilangan adalah 21, berapa bilangan awalnya?",
+    "choices": [
+      "84",
+      "210",
+      "168"
+    ],
+    "answer": "168",
+    "explanation": "21 adalah satu dari delapan bagian. Nilai awal adalah 21 × 8 = 168."
+  }
+]

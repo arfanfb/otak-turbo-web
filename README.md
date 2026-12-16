@@ -1,6 +1,6 @@
 # Homepage OTAK TURBO
 
-Buka `index.html` untuk melihat situs. Kedua halaman, gambar, video, dan bundle React memakai jalur relatif sehingga folder ini bisa dibuka secara lokal atau disalin ke hosting statis.
+Buka `index.html` untuk koleksi animasi atau `matematika.html` untuk Matematika Kilat. Halaman, gambar, video, dan bundle React memakai jalur relatif sehingga folder ini bisa dibuka secara lokal atau disalin ke hosting statis.
 
 ## Pengembangan
 
@@ -20,7 +20,8 @@ Vite menampilkan alamat pratinjau lokal. Untuk memeriksa tipe dan membangun vers
 - Untuk episode baru, salin file contoh, ganti nomor `episode` sesuai nomor di katalog, lalu impor dan tambahkan bank baru ke daftar `quizzes` di `src/catalog.ts`. Jalankan `npm run build` setelah mengubah data. Tautan bio untuk Episode 1 adalah [Coba kuis Episode 01](https://otakturbo.ai.id/#kuis-episode-01).
 - Edit `src/Home.tsx` dan `src/StoryDialog.tsx` untuk beranda dan interaksi. Header serta footer bersama ada di `src/Layout.tsx`.
 - Edit `src/Guide.tsx` untuk panduan desain. Gaya visual ada di `style.css` dan `panduan.css`.
+- Matematika Kilat memiliki halaman sendiri. Edit materi di `src/MathPage.tsx` dan simpan soal matematikanya di `src/data/matematika/`. Kuis di halaman itu memakai komponen latihan yang sama dengan kuis episode.
 
-Build menghasilkan `index.html`, `panduan.html`, dan `build/studio.js`. Kedua halaman sudah berisi HTML saat dibuka. React mengaktifkan pemutar, filter, dan kuis di beranda. Panduan desain dapat dibaca langsung sebagai HTML.
+Build menghasilkan `index.html`, `matematika.html`, `panduan.html`, dan `build/studio.js`. Tiap halaman sudah berisi HTML saat dibuka. React mengaktifkan pemutar, filter serta kuis di beranda dan Matematika Kilat.
 
-Untuk membagikan hasil build, sertakan kedua HTML, kedua CSS, folder `build/`, dan folder `assets/`.
+Untuk membagikan hasil build, sertakan ketiga HTML, kedua CSS, folder `build/`, dan folder `assets/`.

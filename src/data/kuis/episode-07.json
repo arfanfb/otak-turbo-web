@@ -1,0 +1,205 @@
+{
+  "episode": "07",
+  "questions": [
+    {
+      "text": "Waktu tunggu lima pasien adalah 8, 3, 12, 6, 4 menit. Berapa mediannya?",
+      "choices": [
+        "6 menit",
+        "8 menit",
+        "12 menit"
+      ],
+      "answer": "6 menit",
+      "explanation": "Urutannya 3, 4, 6, 8, 12. Data ke-3 adalah 6."
+    },
+    {
+      "text": "Skor latihan Tia adalah 82, 71, 88, 76, 79. Berapa median skornya?",
+      "choices": [
+        "82",
+        "79",
+        "76"
+      ],
+      "answer": "79",
+      "explanation": "Urutannya 71, 76, 79, 82, 88. Data ke-3 adalah 79."
+    },
+    {
+      "text": "Pengunjung sebuah kios dalam enam jam tercatat 22, 10, 15, 12, 18, 26 orang. Berapa mediannya?",
+      "choices": [
+        "15 orang",
+        "18 orang",
+        "16,5 orang"
+      ],
+      "answer": "16,5 orang",
+      "explanation": "Urutannya 10, 12, 15, 18, 22, 26. Rata-rata dua nilai tengah 15 dan 18 adalah 16,5."
+    },
+    {
+      "text": "Jumlah buku yang dipinjam selama lima hari adalah 7, 5, 7, 9, 2. Berapa mediannya?",
+      "choices": [
+        "7 buku",
+        "5 buku",
+        "8 buku"
+      ],
+      "answer": "7 buku",
+      "explanation": "Urutannya 2, 5, 7, 7, 9. Data ke-3 adalah 7."
+    },
+    {
+      "text": "Suhu yang tercatat adalah 28, 30, 29, 27 °C. Berapa median suhu tersebut?",
+      "choices": [
+        "29 °C",
+        "28,5 °C",
+        "28 °C"
+      ],
+      "answer": "28,5 °C",
+      "explanation": "Urutannya 27, 28, 29, 30. Rata-rata dua nilai tengah 28 dan 29 adalah 28,5."
+    },
+    {
+      "text": "Waktu empat pelari mencapai garis akhir adalah 52, 49, 46, 51 detik. Berapa mediannya?",
+      "choices": [
+        "49 detik",
+        "51 detik",
+        "50 detik"
+      ],
+      "answer": "50 detik",
+      "explanation": "Urutannya 46, 49, 51, 52. Rata-rata dua nilai tengah 49 dan 51 adalah 50."
+    },
+    {
+      "text": "Berat lima paket adalah 1,4, 2,1, 1,1, 1,8, 1,5 kg. Berapa median beratnya?",
+      "choices": [
+        "1,5 kg",
+        "1,4 kg",
+        "1,8 kg"
+      ],
+      "answer": "1,5 kg",
+      "explanation": "Urutannya 1,1, 1,4, 1,5, 1,8, 2,1. Data ke-3 adalah 1,5."
+    },
+    {
+      "text": "Penjualan tiket per hari tercatat 34, 22, 19, 41, 26, 17, 28. Berapa median penjualan hariannya?",
+      "choices": [
+        "28 tiket",
+        "26 tiket",
+        "22 tiket"
+      ],
+      "answer": "26 tiket",
+      "explanation": "Urutannya 17, 19, 22, 26, 28, 34, 41. Data ke-4 adalah 26."
+    },
+    {
+      "text": "Level air di empat penampung adalah 14, 9, 18, 11 cm. Berapa mediannya?",
+      "choices": [
+        "11 cm",
+        "14 cm",
+        "12,5 cm"
+      ],
+      "answer": "12,5 cm",
+      "explanation": "Urutannya 9, 11, 14, 18. Rata-rata dua nilai tengah 11 dan 14 adalah 12,5."
+    },
+    {
+      "text": "Lima transaksi dibayar dengan nominal 12.000, 8.000, 25.000, 15.000, 10.000 rupiah. Berapa mediannya?",
+      "choices": [
+        "12.000 rupiah",
+        "10.000 rupiah",
+        "15.000 rupiah"
+      ],
+      "answer": "12.000 rupiah",
+      "explanation": "Urutannya 8.000, 10.000, 12.000, 15.000, 25.000. Data ke-3 adalah 12.000."
+    },
+    {
+      "text": "Jarak pengiriman delapan paket dalam km adalah 9, 4, 7, 3, 12, 6, 15, 11. Berapa mediannya?",
+      "choices": [
+        "9 km",
+        "8 km",
+        "7 km"
+      ],
+      "answer": "8 km",
+      "explanation": "Urutannya 3, 4, 6, 7, 9, 11, 12, 15. Rata-rata dua nilai tengah 7 dan 9 adalah 8."
+    },
+    {
+      "text": "Jumlah pesanan enam meja adalah 5, 2, 6, 3, 6, 4. Berapa mediannya?",
+      "choices": [
+        "4 pesanan",
+        "5 pesanan",
+        "4,5 pesanan"
+      ],
+      "answer": "4,5 pesanan",
+      "explanation": "Urutannya 2, 3, 4, 5, 6, 6. Rata-rata dua nilai tengah 4 dan 5 adalah 4,5."
+    },
+    {
+      "text": "Jika 12 menit pada data klinik 8, 3, 12, 6, 4 diubah menjadi 20 menit, apakah mediannya berubah?",
+      "choices": [
+        "Tetap 6 menit",
+        "Naik menjadi 8 menit",
+        "Naik menjadi 20 menit"
+      ],
+      "answer": "Tetap 6 menit",
+      "explanation": "Data baru terurut 3, 4, 6, 8, 20. Data ke-3 tetap 6."
+    },
+    {
+      "text": "Ada tujuh nilai tunggal. Setelah data diurutkan, posisi mana yang menjadi median?",
+      "choices": [
+        "Data ke-5",
+        "Data ke-4",
+        "Data ke-3"
+      ],
+      "answer": "Data ke-4",
+      "explanation": "Tiga nilai berada di masing-masing sisi data ke-4."
+    },
+    {
+      "text": "Ada sepuluh data. Bagaimana menghitung median setelah data diurutkan?",
+      "choices": [
+        "Ambil data ke-5",
+        "Rata-ratakan data ke-4 dan ke-5",
+        "Rata-ratakan data ke-5 dan ke-6"
+      ],
+      "answer": "Rata-ratakan data ke-5 dan ke-6",
+      "explanation": "Data genap punya dua nilai tengah, yaitu posisi 5 dan 6."
+    },
+    {
+      "text": "Tiga paket beratnya 2 kg, dua paket 5 kg, dan satu paket 8 kg. Berapa median berat paket?",
+      "choices": [
+        "3,5 kg",
+        "2 kg",
+        "5 kg"
+      ],
+      "answer": "3,5 kg",
+      "explanation": "Urutannya 2, 2, 2, 5, 5, 8. Dua nilai tengah 2 dan 5 menghasilkan rata-rata 3,5."
+    },
+    {
+      "text": "Bandingkan median kelompok A (2, 8, 4) dan kelompok B (9, 3, 4).",
+      "choices": [
+        "Median B lebih besar",
+        "Median keduanya sama",
+        "Median A lebih besar"
+      ],
+      "answer": "Median keduanya sama",
+      "explanation": "Urutan A adalah 2, 4, 8 dan urutan B adalah 3, 4, 9. Keduanya punya nilai tengah 4."
+    },
+    {
+      "text": "Data 3, 5, 8, 9 sudah terurut. Tambahkan 6 ke daftar. Berapa median barunya?",
+      "choices": [
+        "5",
+        "6,5",
+        "6"
+      ],
+      "answer": "6",
+      "explanation": "Setelah 6 ditambahkan, urutannya 3, 5, 6, 8, 9. Nilai tengahnya 6."
+    },
+    {
+      "text": "Lima bilangan terurut adalah 2, 4, x, 10, 12. Jika mediannya 7, berapa x?",
+      "choices": [
+        "7",
+        "5",
+        "10"
+      ],
+      "answer": "7",
+      "explanation": "Data ke-3 adalah x dan langsung menjadi median. Jadi x = 7."
+    },
+    {
+      "text": "Median durasi 4, 6, 8 menit adalah 6 menit. Semua durasi naik 2 menit. Berapa median baru?",
+      "choices": [
+        "10 menit",
+        "8 menit",
+        "6 menit"
+      ],
+      "answer": "8 menit",
+      "explanation": "Data baru adalah 6, 8, 10 menit. Nilai tengah ikut naik 2 menjadi 8 menit."
+    }
+  ]
+}

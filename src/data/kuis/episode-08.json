@@ -1,0 +1,205 @@
+{
+  "episode": "08",
+  "questions": [
+    {
+      "text": "Rute Raka 6 cm di peta skala 1:50.000. Berapa jarak sebenarnya?",
+      "choices": [
+        "0,3 km",
+        "30 km",
+        "3 km"
+      ],
+      "answer": "3 km",
+      "explanation": "Kalikan 6 × 50.000 = 300.000 cm. Itu setara dengan 3 km."
+    },
+    {
+      "text": "Peta kota berskala 1:40.000. Dua museum berjarak 7,5 cm di peta. Berapa jarak sebenarnya?",
+      "choices": [
+        "3 km",
+        "0,3 km",
+        "30 km"
+      ],
+      "answer": "3 km",
+      "explanation": "Kalikan 7,5 × 40.000 = 300.000 cm. Itu setara dengan 3 km."
+    },
+    {
+      "text": "Jalur taman 4 cm pada denah skala 1:2.500. Berapa panjang jalur itu?",
+      "choices": [
+        "1.000 m",
+        "100 m",
+        "10 m"
+      ],
+      "answer": "100 m",
+      "explanation": "Kalikan 4 × 2.500 = 10.000 cm. Itu setara dengan 100 m."
+    },
+    {
+      "text": "Rute sepeda lain sepanjang 4 cm di peta skala 1:50.000. Berapa jaraknya?",
+      "choices": [
+        "4 km",
+        "20 km",
+        "2 km"
+      ],
+      "answer": "2 km",
+      "explanation": "Kalikan 4 × 50.000 = 200.000 cm. Itu setara dengan 2 km."
+    },
+    {
+      "text": "Pada peta skala 1:250.000, rute antarpos 3,6 cm. Berapa panjang rute sebenarnya?",
+      "choices": [
+        "9 km",
+        "0,9 km",
+        "90 km"
+      ],
+      "answer": "9 km",
+      "explanation": "Kalikan 3,6 × 250.000 = 900.000 cm. Itu setara dengan 9 km."
+    },
+    {
+      "text": "Koridor pada denah skala 1:200 tergambar 8,5 cm. Berapa panjang koridor asli?",
+      "choices": [
+        "170 m",
+        "17 m",
+        "1,7 m"
+      ],
+      "answer": "17 m",
+      "explanation": "Kalikan 8,5 × 200 = 1.700 cm. Itu setara dengan 17 m."
+    },
+    {
+      "text": "Di peta skala 1:75.000, rute menuju danau tergambar 2,4 cm. Berapa jarak sebenarnya?",
+      "choices": [
+        "0,18 km",
+        "18 km",
+        "1,8 km"
+      ],
+      "answer": "1,8 km",
+      "explanation": "Kalikan 2,4 × 75.000 = 180.000 cm. Itu setara dengan 1,8 km."
+    },
+    {
+      "text": "Panjang taman digambar 12 cm pada skala 1:125. Berapa panjang aslinya?",
+      "choices": [
+        "15 m",
+        "1,5 m",
+        "150 m"
+      ],
+      "answer": "15 m",
+      "explanation": "Kalikan 12 × 125 = 1.500 cm. Itu setara dengan 15 m."
+    },
+    {
+      "text": "Jalur pendakian ditandai sepanjang 12 cm pada peta skala 1:25.000. Berapa jaraknya?",
+      "choices": [
+        "30 km",
+        "3 km",
+        "0,3 km"
+      ],
+      "answer": "3 km",
+      "explanation": "Kalikan 12 × 25.000 = 300.000 cm. Itu setara dengan 3 km."
+    },
+    {
+      "text": "Pada denah 1:1.500, jarak pintu masuk ke aula 6 cm. Berapa jarak sebenarnya?",
+      "choices": [
+        "9 m",
+        "900 m",
+        "90 m"
+      ],
+      "answer": "90 m",
+      "explanation": "Kalikan 6 × 1.500 = 9.000 cm. Itu setara dengan 90 m."
+    },
+    {
+      "text": "Jarak nyata 2,5 km. Pada peta skala 1:50.000, berapa cm panjang garisnya?",
+      "choices": [
+        "5 cm",
+        "0,5 cm",
+        "50 cm"
+      ],
+      "answer": "5 cm",
+      "explanation": "2,5 km = 250.000 cm. Bagi dengan 50.000 untuk mendapat 5 cm."
+    },
+    {
+      "text": "Gedung dan halte berjarak 1,8 km pada peta berskala 1:30.000. Berapa jaraknya di peta?",
+      "choices": [
+        "60 cm",
+        "6 cm",
+        "0,6 cm"
+      ],
+      "answer": "6 cm",
+      "explanation": "1,8 km = 180.000 cm. Panjang pada peta 180.000 ÷ 30.000 = 6 cm."
+    },
+    {
+      "text": "Sebuah lapangan panjangnya 120 m. Berapa panjang gambar lapangan pada skala 1:600?",
+      "choices": [
+        "2 cm",
+        "200 cm",
+        "20 cm"
+      ],
+      "answer": "20 cm",
+      "explanation": "120 m = 12.000 cm. Pada denah, panjangnya 12.000 ÷ 600 = 20 cm."
+    },
+    {
+      "text": "Jarak 4 cm di peta mewakili 8 km. Berapa skalanya?",
+      "choices": [
+        "1:200.000",
+        "1:20.000",
+        "1:320.000"
+      ],
+      "answer": "1:200.000",
+      "explanation": "8 km = 800.000 cm. Perbandingan 4 : 800.000 menyederhana menjadi 1 : 200.000."
+    },
+    {
+      "text": "Jarak gudang 90 m dan tergambar 3 cm pada denah. Berapa skalanya?",
+      "choices": [
+        "1:30.000",
+        "1:3.000",
+        "1:300"
+      ],
+      "answer": "1:3.000",
+      "explanation": "90 m = 9.000 cm. Bagi kedua sisi rasio 3 : 9.000 dengan 3."
+    },
+    {
+      "text": "Pada peta, 2 cm mewakili 500 m. Berapa skala peta tersebut?",
+      "choices": [
+        "1:2.500",
+        "1:50.000",
+        "1:25.000"
+      ],
+      "answer": "1:25.000",
+      "explanation": "500 m = 50.000 cm. Satu cm pada peta mewakili 25.000 cm."
+    },
+    {
+      "text": "Pada skala 1:20.000, rute A 3 cm dan rute B 2,5 cm. Berapa selisih jarak sebenarnya?",
+      "choices": [
+        "100 m",
+        "10 m",
+        "1.000 m"
+      ],
+      "answer": "100 m",
+      "explanation": "Selisih di peta 0,5 cm. Kalikan 0,5 × 20.000 = 10.000 cm, yaitu 100 meter."
+    },
+    {
+      "text": "Rute yang sama tergambar 8 cm pada peta 1:25.000. Berapa panjangnya pada peta 1:50.000?",
+      "choices": [
+        "16 cm",
+        "4 cm",
+        "8 cm"
+      ],
+      "answer": "4 cm",
+      "explanation": "Rute aslinya sama. Penyebut skala menjadi dua kali lipat, jadi garis pada peta menjadi setengahnya."
+    },
+    {
+      "text": "Pada peta skala 1:50.000, Raka menyusuri dua ruas berturut-turut, 2,4 cm dan 3,6 cm. Berapa panjang rute total?",
+      "choices": [
+        "2 km",
+        "6 km",
+        "3 km"
+      ],
+      "answer": "3 km",
+      "explanation": "Jumlah ruas di peta 6 cm. Tiap cm mewakili 0,5 km, sehingga panjang totalnya 3 km."
+    },
+    {
+      "text": "Dua peta menunjukkan jalan yang sama. Peta A berskala 1:10.000 dan peta B 1:100.000. Di peta mana garis jalannya lebih panjang?",
+      "choices": [
+        "Peta A",
+        "Peta B",
+        "Sama panjang"
+      ],
+      "answer": "Peta A",
+      "explanation": "Untuk jarak asal yang sama, penyebut lebih kecil menghasilkan garis peta lebih panjang. Pada peta A, garisnya 10 kali sepanjang garis di peta B."
+    }
+  ]
+}
