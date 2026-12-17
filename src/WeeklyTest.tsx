@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import { Footer, Header } from './Layout';
 
 interface Answer { choice: number | null; flagged: boolean }
 interface Question { section: string; text: string; choices: string[] }
@@ -156,12 +155,15 @@ function Exam({ data, busy, seconds, message, update, finish }: {
   }
   return <>
     <div className="weekly-bar">
-      <div><strong>{data.pack!.title}</strong><span>{answered}/{questions.length} terjawab · {flagged} ragu</span></div>
+      <div><span>Sesi ujian</span><strong>{data.pack!.title}</strong></div>
       <div className="weekly-timer" aria-label="Sisa waktu" role="timer"><span>Sisa waktu</span>{clockLabel(seconds)}</div>
     </div>
     <div className="weekly-grid">
       <section className="weekly-card weekly-question" aria-labelledby="weekly-question">
-        <p className="weekly-kicker">{question.section} · Soal {index + 1} dari {questions.length}</p>
+        <div className="weekly-question-meta">
+          <p className="weekly-kicker">Soal {index + 1} dari {questions.length}</p>
+          <span>{question.section}</span>
+        </div>
         <h2 id="weekly-question" ref={heading} tabIndex={-1}>{question.text}</h2>
         <fieldset disabled={disabled}>
           <legend className="weekly-sr">Pilihan untuk soal {index + 1}</legend>
@@ -190,6 +192,11 @@ function Exam({ data, busy, seconds, message, update, finish }: {
       </section>
       <aside className="weekly-card weekly-overview" aria-label="Peta soal">
         <h2>Peta soal</h2>
+        <dl className="weekly-counts">
+          <div><dt>Terjawab</dt><dd>{answered}</dd></div>
+          <div><dt>Kosong</dt><dd>{questions.length - answered}</dd></div>
+          <div><dt>Ragu</dt><dd>{flagged}</dd></div>
+        </dl>
         <div className="weekly-number-grid">{answers.map((item, i) => {
           const status = item.flagged ? 'ragu' : item.choice !== null ? 'terjawab' : 'kosong';
           return <button key={i} type="button" className={'weekly-number weekly-' + status}
@@ -288,21 +295,23 @@ export function WeeklyTest() {
   }, [seconds, deadline, expiryChecked, busy]);
 
   return <>
-    <a className="skip" href="#pilihan">Lewati ke tes</a>
-    <Header weekly />
-    <main className="wrap weekly-page" id="pilihan">
-      <div className="weekly-heading">
-        <div><p className="weekly-kicker">Latihan SKD CPNS</p><h1>Tes Mingguan</h1></div>
-        {session && <button type="button" disabled={busy} onClick={() => void mutate('logout')}>Keluar akun</button>}
+    <a className="weekly-skip" href="#pilihan">Lewati ke tes</a>
+    <header className="weekly-header">
+      <div className="weekly-container">
+        <div><span>Tes Mingguan</span><h1>Simulasi SKD</h1></div>
+        {session ? <button type="button" disabled={busy} onClick={() => void mutate('logout')}>Keluar akun</button> :
+          <a href="index.html">Kembali ke beranda</a>}
       </div>
+    </header>
+    <main className="weekly-container weekly-page" id="pilihan">
       {message && <p className="weekly-notice" role="alert">{message} {session !== false &&
         <button type="button" onClick={() => { setMessage(''); setRetry(value => value + 1); }}>Coba lagi</button>}</p>}
       {session === undefined && !message && <p role="status">Memuat tes…</p>}
       {session === false && <section className="weekly-card weekly-intro">
         <h2>Masuk ke Tes Mingguan</h2>
-        <p>Latihan soal TWK, TIU, dan TKP dengan waktu terbatas. Gunakan akun Google lo untuk masuk.</p>
+        <p>Masuk dengan Google untuk mengerjakan simulasi TWK, TIU, dan TKP.</p>
         <SignIn onSignedIn={signedIn.current} />
-        <p className="weekly-muted">Latihan mandiri Otak Turbo. Tes resmi diselenggarakan oleh BKN.</p>
+        <p className="weekly-muted">Simulasi latihan mandiri.</p>
       </section>}
       {session && !data && !message && <p role="status">Memuat paket…</p>}
       {session && data && !data.pack && <section className="weekly-card"><h2>Paket minggu ini belum tersedia</h2>
@@ -317,12 +326,12 @@ export function WeeklyTest() {
           <div><dt>Percobaan</dt><dd>1 per paket</dd></div>
         </dl>
         <ol className="weekly-instructions">
-          <li>Timer berjalan sejak lo menekan <strong>Mulai ujian</strong>.</li>
+          <li>Timer berjalan setelah Anda menekan <strong>Mulai ujian</strong>.</li>
           <li>Pilih jawaban, lalu tekan <strong>Simpan dan lanjutkan</strong>. Gunakan <strong>Lewatkan soal</strong> atau peta soal untuk pindah.</li>
           <li>Saat waktu habis atau ujian dikumpulkan, server menghitung nilai dari jawaban yang tersimpan.</li>
         </ol>
         <label className="weekly-ready"><input type="checkbox" checked={ready}
-          onChange={event => setReady(event.target.checked)} /> Gue sudah membaca petunjuk dan siap mulai.</label>
+          onChange={event => setReady(event.target.checked)} /> Saya sudah membaca petunjuk dan siap mulai.</label>
         <button type="button" className="weekly-primary" disabled={busy || !ready}
           onClick={() => void mutate('start')}>Mulai ujian</button>
       </section>}
@@ -339,6 +348,5 @@ export function WeeklyTest() {
         <a href="index.html#koleksi">Lanjut latihan soal →</a>
       </section>}
     </main>
-    <Footer />
   </>;
 }

@@ -12,20 +12,18 @@ export function pageHtml(page: Page, markup: string, script: string) {
   const math = page === 'math';
   const weekly = page === 'weekly';
   const title = guide ? 'Panduan desain — OTAK TURBO' : math ? 'Matematika Kilat — OTAK TURBO' :
-    weekly ? 'Tes Mingguan SKD — OTAK TURBO' : 'OTAK TURBO — Studio latihan soal';
+    weekly ? 'Simulasi SKD | Tes Mingguan' : 'OTAK TURBO — Studio latihan soal';
   return `<!doctype html>
 <html lang="id">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf6ed">
+  <meta name="theme-color" content="${weekly ? '#17243a' : '#faf6ed'}">
   ${guide ? '' : math ? '<meta name="description" content="Latihan Matematika Kilat untuk TIU CPNS. Pelajari persen dan kuadrat, lalu cek pemahaman lewat kuis interaktif.">' :
     weekly ? '<meta name="description" content="Latihan SKD CPNS mingguan dengan timer, peta soal TWK, TIU dan TKP, serta hasil latihan."><meta name="referrer" content="strict-origin-when-cross-origin">' :
     '<meta name="description" content="Tebak dulu, lalu cek hitunganmu. Tonton cerita animasi dan coba kuis TIU orisinal dari OTAK TURBO.">'}
   <title>${title}</title>
-  <link rel="icon" href="assets/simbol.svg">
-  <link rel="stylesheet" href="style.css">
-${guide ? '  <link rel="stylesheet" href="panduan.css">\n' : ''}${weekly ? '  <link rel="stylesheet" href="tes-mingguan.css">\n' : ''}  ${script}
+${weekly ? '  <link rel="stylesheet" href="tes-mingguan.css">\n' : '  <link rel="icon" href="assets/simbol.svg">\n  <link rel="stylesheet" href="style.css">\n'}${guide ? '  <link rel="stylesheet" href="panduan.css">\n' : ''}  ${script}
 </head>
 <body><div id="root">${markup}</div></body>
 </html>\n`;
