@@ -3,8 +3,17 @@ import { useEffect, useRef, useState } from 'react';
 interface Answer { choice: number | null; flagged: boolean }
 interface Question { section: string; text: string; choices: string[] }
 interface SectionScore { section: string; score: number; max: number }
+interface WeeklyPack {
+  id: string;
+  title: string;
+  questionCount: number;
+  durationSeconds: number;
+  startsAtMs?: number;
+  endsAtMs?: number;
+  sections?: { section: string; questionCount: number }[];
+}
 interface WeeklyState {
-  pack: { id: string; title: string; questionCount: number; durationSeconds: number } | null;
+  pack: WeeklyPack | null;
   serverTimeMs?: number;
   attempt?: { deadlineMs: number; answers: Answer[]; finished: boolean };
   questions?: Question[];
@@ -102,6 +111,77 @@ function useSeconds(deadline: number | undefined, serverOffset: number) {
 function clockLabel(seconds: number | undefined) {
   if (seconds === undefined) return '—';
   return [Math.floor(seconds / 60), seconds % 60].map(value => String(value).padStart(2, '0')).join(':');
+}
+
+const wibDate = new Intl.DateTimeFormat('id-ID', {
+  dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Jakarta',
+});
+const sectionNames: Record<string, string> = {
+  TWK: 'Tes Wawasan Kebangsaan',
+  TIU: 'Tes Intelegensia Umum',
+  TKP: 'Tes Karakteristik Pribadi',
+};
+
+function Preparation({ pack, busy, message, start }: {
+  pack: WeeklyPack; busy: boolean; message: string; start: () => void;
+}) {
+  const [details, setDetails] = useState(false);
+  const confirmation = useRef<HTMLDialogElement>(null);
+  const heading = useRef<HTMLHeadingElement>(null);
+  function navigate(showDetails: boolean) {
+    setDetails(showDetails);
+    requestAnimationFrame(() => heading.current?.focus());
+  }
+  return <section className="weekly-card weekly-intro" aria-labelledby="weekly-preparation-heading">
+    <h2 id="weekly-preparation-heading" ref={heading} tabIndex={-1}>
+      {details ? 'Detail simulasi' : 'Daftar simulasi'}
+    </h2>
+    <p className={details ? undefined : 'weekly-pack-title'}>{pack.title}</p>
+    <dl className="weekly-pack-facts">
+      <div><dt>Jumlah soal</dt><dd>{pack.questionCount}</dd></div>
+      <div><dt>Durasi</dt><dd>{Math.ceil(pack.durationSeconds / 60)} menit</dd></div>
+      <div><dt>Percobaan</dt><dd>1 per paket</dd></div>
+    </dl>
+    {pack.startsAtMs !== undefined && pack.endsAtMs !== undefined && <p className="weekly-muted">
+      Tersedia {wibDate.format(pack.startsAtMs)} sampai {wibDate.format(pack.endsAtMs)} WIB.
+    </p>}
+    {!details ? <button className="weekly-primary weekly-detail-action" type="button"
+      onClick={() => navigate(true)}>Lihat detail ujian</button> : <>
+      {pack.sections && <section className="weekly-materials" aria-labelledby="weekly-materials-title">
+        <h3 id="weekly-materials-title">Materi ujian</h3>
+        <ul>{pack.sections.filter(section => section.questionCount > 0).map(section => <li key={section.section}>
+          <span>{sectionNames[section.section] ?? section.section} ({section.section})</span>
+          <strong>{section.questionCount} soal</strong>
+        </li>)}</ul>
+      </section>}
+      <section className="weekly-materials" aria-labelledby="weekly-instructions-title">
+        <h3 id="weekly-instructions-title">Petunjuk pengerjaan</h3>
+        <ol className="weekly-instructions">
+          <li>Pilih jawaban, lalu klik <strong>Simpan dan lanjutkan</strong>. Peta soal menampilkan pilihan yang tersimpan.</li>
+          <li>Gunakan <strong>Lewatkan soal</strong> atau peta soal untuk berpindah.</li>
+          <li>Saat waktu habis, sistem mengakhiri ujian dan menghitung nilai dari jawaban yang tersimpan.</li>
+        </ol>
+      </section>
+      <div className="weekly-actions weekly-detail-action">
+        <button type="button" onClick={() => navigate(false)}>Kembali ke daftar</button>
+        <button type="button" className="weekly-primary" onClick={() => confirmation.current?.showModal()}>
+          Mulai ujian
+        </button>
+      </div>
+      <dialog ref={confirmation} className="weekly-card weekly-confirm" aria-labelledby="weekly-start-title"
+        onCancel={event => { if (busy) event.preventDefault(); }}>
+        <h2 id="weekly-start-title">Konfirmasi mulai ujian</h2>
+        <p>Timer mulai setelah Anda mengonfirmasi. Paket ini tersedia untuk satu percobaan per akun.</p>
+        {message && <p className="weekly-notice" role="alert">{message}</p>}
+        <div className="weekly-actions">
+          <button type="button" disabled={busy} onClick={() => confirmation.current?.close()}>Batal</button>
+          <button type="button" className="weekly-primary" disabled={busy} onClick={start}>
+            {busy ? 'Memulai…' : 'Ya, mulai ujian'}
+          </button>
+        </div>
+      </dialog>
+    </>}
+  </section>;
 }
 
 function Exam({ data, busy, seconds, message, update, finish }: {
@@ -229,7 +309,6 @@ export function WeeklyTest() {
   const [serverOffset, setServerOffset] = useState(0);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
-  const [ready, setReady] = useState(false);
   const [retry, setRetry] = useState(0);
   const [expiryChecked, setExpiryChecked] = useState<number>();
   const pending = useRef(false);
@@ -275,7 +354,6 @@ export function WeeklyTest() {
         googleIdentity()?.disableAutoSelect();
         setSession(false);
         setData(undefined);
-        setReady(false);
       } else receive(await request<WeeklyState>(path, body));
       return true;
     } catch (err) {
@@ -316,25 +394,8 @@ export function WeeklyTest() {
       {session && !data && !message && <p role="status">Memuat paket…</p>}
       {session && data && !data.pack && <section className="weekly-card"><h2>Paket minggu ini belum tersedia</h2>
         <p>Coba latihan yang sudah tersedia di koleksi.</p><a href="index.html#koleksi">Buka koleksi latihan</a></section>}
-      {session && data?.pack && !data.attempt && <section className="weekly-card weekly-intro">
-        <p className="weekly-kicker">Persiapan ujian</p>
-        <h2>Konfirmasi dan petunjuk</h2>
-        <p>{data.pack.title}</p>
-        <dl className="weekly-pack-facts">
-          <div><dt>Soal</dt><dd>{data.pack.questionCount}</dd></div>
-          <div><dt>Waktu</dt><dd>{Math.ceil(data.pack.durationSeconds / 60)} menit</dd></div>
-          <div><dt>Percobaan</dt><dd>1 per paket</dd></div>
-        </dl>
-        <ol className="weekly-instructions">
-          <li>Timer berjalan setelah Anda menekan <strong>Mulai ujian</strong>.</li>
-          <li>Pilih jawaban, lalu tekan <strong>Simpan dan lanjutkan</strong>. Gunakan <strong>Lewatkan soal</strong> atau peta soal untuk pindah.</li>
-          <li>Saat waktu habis atau ujian dikumpulkan, server menghitung nilai dari jawaban yang tersimpan.</li>
-        </ol>
-        <label className="weekly-ready"><input type="checkbox" checked={ready}
-          onChange={event => setReady(event.target.checked)} /> Saya sudah membaca petunjuk dan siap mulai.</label>
-        <button type="button" className="weekly-primary" disabled={busy || !ready}
-          onClick={() => void mutate('start')}>Mulai ujian</button>
-      </section>}
+      {session && data?.pack && !data.attempt &&
+        <Preparation pack={data.pack} busy={busy} message={message} start={() => void mutate('start')} />}
       {session && data?.attempt && !data.attempt.finished && data.questions &&
         <Exam data={data} busy={busy} seconds={seconds} message={message} finish={() => void mutate('submit')}
           update={(index, answer) => mutate('answer', { index, answer })} />}

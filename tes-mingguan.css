@@ -52,8 +52,14 @@ button:disabled { opacity: .52; cursor: default; }
 .weekly-pack-facts dt, .weekly-counts dt { font-size: .78rem; color: var(--muted); }
 .weekly-pack-facts dd, .weekly-counts dd { font-variant-numeric: tabular-nums; font-weight: 750; }
 .weekly-instructions { display: grid; gap: .55rem; padding-inline-start: 1.35rem; }
-.weekly-ready { display: flex; align-items: baseline; gap: .55rem; margin: 1rem 0; }
-.weekly-ready input, .weekly-question input { accent-color: var(--blue); }
+.weekly-pack-title { font-weight: 700; }
+.weekly-detail-action { margin-top: 1.05rem; }
+.weekly-materials { margin-top: 1.2rem; }
+.weekly-materials h3 { margin: 0 0 .4rem; font-size: 1rem; }
+.weekly-materials ul { list-style: none; margin: 0; padding: 0; }
+.weekly-materials ul li { display: flex; justify-content: space-between; gap: .5rem; padding: .5rem 0; border-bottom: 1px solid var(--line); }
+.weekly-materials ul strong { white-space: nowrap; }
+.weekly-question input { accent-color: var(--blue); }
 .weekly-muted, .weekly-save-state { color: var(--muted); font-size: .88rem; }
 .weekly-signin { margin: 1.25rem 0; }
 .weekly-notice { margin-bottom: .8rem; padding: .65rem .85rem; border: 1px solid #e3bd6c; border-radius: .35rem; background: var(--amber); color: #4e3612; }
