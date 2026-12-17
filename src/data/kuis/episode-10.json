@@ -1,0 +1,226 @@
+{
+  "episode": "10",
+  "title": "Latihan Harga Sebelum Diskon",
+  "questions": [
+    {
+      "text": "Harga tas kuning setelah diskon 20% adalah Rp80.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp100.000",
+        "Rp96.000",
+        "Rp80.000",
+        "Rp120.000"
+      ],
+      "answer": "Rp100.000",
+      "explanation": "Harga baru adalah 80% dari harga awal. Rp80.000 ÷ 0,8 = Rp100.000."
+    },
+    {
+      "text": "Harga jaket hujan setelah diskon 25% adalah Rp135.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp168.750",
+        "Rp180.000",
+        "Rp135.000",
+        "Rp225.000"
+      ],
+      "answer": "Rp180.000",
+      "explanation": "Harga baru adalah 75% dari harga awal. Rp135.000 ÷ 0,75 = Rp180.000."
+    },
+    {
+      "text": "Harga helm sepeda setelah diskon 15% adalah Rp204.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp234.600",
+        "Rp204.000",
+        "Rp240.000",
+        "Rp276.000"
+      ],
+      "answer": "Rp240.000",
+      "explanation": "Harga baru adalah 85% dari harga awal. Rp204.000 ÷ 0,85 = Rp240.000."
+    },
+    {
+      "text": "Harga paket tryout setelah diskon 12% adalah Rp110.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp123.200",
+        "Rp110.000",
+        "Rp140.000",
+        "Rp125.000"
+      ],
+      "answer": "Rp125.000",
+      "explanation": "Harga baru adalah 88% dari harga awal. Rp110.000 ÷ 0,88 = Rp125.000."
+    },
+    {
+      "text": "Harga speaker portabel setelah diskon 35% adalah Rp195.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp300.000",
+        "Rp263.250",
+        "Rp195.000",
+        "Rp405.000"
+      ],
+      "answer": "Rp300.000",
+      "explanation": "Harga baru adalah 65% dari harga awal. Rp195.000 ÷ 0,65 = Rp300.000."
+    },
+    {
+      "text": "Harga sepatu kerja setelah diskon 30% adalah Rp182.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp236.600",
+        "Rp260.000",
+        "Rp182.000",
+        "Rp338.000"
+      ],
+      "answer": "Rp260.000",
+      "explanation": "Harga baru adalah 70% dari harga awal. Rp182.000 ÷ 0,7 = Rp260.000."
+    },
+    {
+      "text": "Harga kursus desain setelah diskon 18% adalah Rp328.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp387.040",
+        "Rp328.000",
+        "Rp400.000",
+        "Rp472.000"
+      ],
+      "answer": "Rp400.000",
+      "explanation": "Harga baru adalah 82% dari harga awal. Rp328.000 ÷ 0,82 = Rp400.000."
+    },
+    {
+      "text": "Harga rak buku setelah diskon 20% adalah Rp140.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp168.000",
+        "Rp140.000",
+        "Rp210.000",
+        "Rp175.000"
+      ],
+      "answer": "Rp175.000",
+      "explanation": "Harga baru adalah 80% dari harga awal. Rp140.000 ÷ 0,8 = Rp175.000."
+    },
+    {
+      "text": "Harga ongkos servis sepeda setelah diskon 10% adalah Rp135.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp150.000",
+        "Rp148.500",
+        "Rp135.000",
+        "Rp165.000"
+      ],
+      "answer": "Rp150.000",
+      "explanation": "Harga baru adalah 90% dari harga awal. Rp135.000 ÷ 0,9 = Rp150.000."
+    },
+    {
+      "text": "Harga paket bibit setelah diskon 25% adalah Rp90.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp112.500",
+        "Rp120.000",
+        "Rp90.000",
+        "Rp150.000"
+      ],
+      "answer": "Rp120.000",
+      "explanation": "Harga baru adalah 75% dari harga awal. Rp90.000 ÷ 0,75 = Rp120.000."
+    },
+    {
+      "text": "Harga tiket kereta wisata setelah diskon 40% adalah Rp120.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp168.000",
+        "Rp120.000",
+        "Rp200.000",
+        "Rp280.000"
+      ],
+      "answer": "Rp200.000",
+      "explanation": "Harga baru adalah 60% dari harga awal. Rp120.000 ÷ 0,6 = Rp200.000."
+    },
+    {
+      "text": "Harga satu dus keramik setelah diskon 5% adalah Rp152.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp159.600",
+        "Rp152.000",
+        "Rp168.000",
+        "Rp160.000"
+      ],
+      "answer": "Rp160.000",
+      "explanation": "Harga baru adalah 95% dari harga awal. Rp152.000 ÷ 0,95 = Rp160.000."
+    },
+    {
+      "text": "Harga biaya cetak undangan setelah diskon 20% adalah Rp220.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp275.000",
+        "Rp264.000",
+        "Rp220.000",
+        "Rp330.000"
+      ],
+      "answer": "Rp275.000",
+      "explanation": "Harga baru adalah 80% dari harga awal. Rp220.000 ÷ 0,8 = Rp275.000."
+    },
+    {
+      "text": "Harga langganan buku audio setelah diskon 37,5% adalah Rp300.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp412.500",
+        "Rp480.000",
+        "Rp300.000",
+        "Rp660.000"
+      ],
+      "answer": "Rp480.000",
+      "explanation": "Harga baru adalah 62.5% dari harga awal. Rp300.000 ÷ 0,625 = Rp480.000."
+    },
+    {
+      "text": "Harga sepatu panjat setelah diskon 22% adalah Rp390.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp475.800",
+        "Rp390.000",
+        "Rp500.000",
+        "Rp610.000"
+      ],
+      "answer": "Rp500.000",
+      "explanation": "Harga baru adalah 78% dari harga awal. Rp390.000 ÷ 0,78 = Rp500.000."
+    },
+    {
+      "text": "Harga paket benang setelah diskon 15% adalah Rp119.000. Berapa harga awalnya?",
+      "choices": [
+        "Rp136.850",
+        "Rp119.000",
+        "Rp161.000",
+        "Rp140.000"
+      ],
+      "answer": "Rp140.000",
+      "explanation": "Harga baru adalah 85% dari harga awal. Rp119.000 ÷ 0,85 = Rp140.000."
+    },
+    {
+      "text": "Setelah diskon 25%, harga lampu meja menjadi Rp165.000. Berapa rupiah potongan yang didapat?",
+      "choices": [
+        "Rp55.000",
+        "Rp165.000",
+        "Rp41.250",
+        "Rp220.000"
+      ],
+      "answer": "Rp55.000",
+      "explanation": "Harga baru adalah 75% dari harga awal. Rp165.000 ÷ 0,75 = Rp220.000. Potongannya Rp220.000 − Rp165.000 = Rp55.000."
+    },
+    {
+      "text": "Setelah diskon 12,5%, harga alat seduh kopi menjadi Rp280.000. Berapa rupiah potongan yang didapat?",
+      "choices": [
+        "Rp280.000",
+        "Rp40.000",
+        "Rp35.000",
+        "Rp320.000"
+      ],
+      "answer": "Rp40.000",
+      "explanation": "Harga baru adalah 87.5% dari harga awal. Rp280.000 ÷ 0,875 = Rp320.000. Potongannya Rp320.000 − Rp280.000 = Rp40.000."
+    },
+    {
+      "text": "Setelah diskon 15%, harga alat gambar menjadi Rp136.000. Berapa rupiah potongan yang didapat?",
+      "choices": [
+        "Rp136.000",
+        "Rp20.400",
+        "Rp24.000",
+        "Rp160.000"
+      ],
+      "answer": "Rp24.000",
+      "explanation": "Harga baru adalah 85% dari harga awal. Rp136.000 ÷ 0,85 = Rp160.000. Potongannya Rp160.000 − Rp136.000 = Rp24.000."
+    },
+    {
+      "text": "Setelah diskon 30%, harga tenda kecil menjadi Rp420.000. Berapa rupiah potongan yang didapat?",
+      "choices": [
+        "Rp420.000",
+        "Rp126.000",
+        "Rp600.000",
+        "Rp180.000"
+      ],
+      "answer": "Rp180.000",
+      "explanation": "Harga baru adalah 70% dari harga awal. Rp420.000 ÷ 0,7 = Rp600.000. Potongannya Rp600.000 − Rp420.000 = Rp180.000."
+    }
+  ]
+}

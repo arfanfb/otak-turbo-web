@@ -6,6 +6,8 @@ import episode05Quiz from './data/kuis/episode-05.json';
 import episode06Quiz from './data/kuis/episode-06.json';
 import episode07Quiz from './data/kuis/episode-07.json';
 import episode08Quiz from './data/kuis/episode-08.json';
+import episode10Quiz from './data/kuis/episode-10.json';
+import episode11Quiz from './data/kuis/episode-11.json';
 
 interface Card {
   id: string;
@@ -115,6 +117,24 @@ export const episodes: Episode[] = [
     question: 'Rute Raka sepanjang 6 cm di peta berskala 1:50.000. Berapa jarak sebenarnya, 3 km atau 30 km?',
     solution: 'Pada skala ini, 1 cm mewakili 50.000 cm atau 500 meter. Jadi 6 × 500 = 3.000 meter atau 3 km. Rute 4 cm pada skala yang sama berarti 2 km.',
     file: 'assets/episode-08.mp4', poster: 'assets/raka-peta.webp', duration: 40
+  },
+  {
+    id: '8', kind: 'episode', number: '10', label: 'Episode 10', title: 'Label Harga yang Luntur',
+    topic: 'Persentase terbalik', cover: 'assets/nisa-label.webp', coverClass: 'label-harga',
+    alt: 'Nisa memeriksa label harga tas di kios',
+    headline: ['Labelnya luntur.', 'Berapa harga awalnya?'],
+    question: 'Tas kuning menjadi Rp80.000 setelah diskon 20%. Berapa harga sebelum diskon?',
+    solution: 'Rp80.000 adalah 80% dari harga awal, jadi bagi dengan 0,8 dan dapat Rp100.000. Tas cokelat yang menjadi Rp120.000 dengan diskon yang sama semula berharga Rp150.000.',
+    file: 'assets/episode-10.mp4', poster: 'assets/nisa-label.webp', duration: 40
+  },
+  {
+    id: '9', kind: 'episode', number: '11', label: 'Episode 11', title: 'Dua Stiker Diskon',
+    topic: 'Diskon bertingkat', cover: 'assets/bima-sepatu.webp', coverClass: 'sepatu',
+    alt: 'Bima melihat sepatu di toko dengan dua stiker diskon',
+    headline: ['Sepatunya diskon dua kali.', 'Uang Bima cukup?'],
+    question: 'Sepatu Rp200.000 didiskon 20% lalu 10%. Bima membawa Rp140.000. Apakah uangnya cukup?',
+    solution: 'Diskon pertama menurunkan harga ke Rp160.000. Diskon 10% berikutnya dihitung dari Rp160.000, jadi harga akhir Rp144.000. Bima kurang Rp4.000.',
+    file: 'assets/episode-11.mp4', poster: 'assets/bima-sepatu.webp', duration: 40
   }
 ];
 
@@ -130,7 +150,7 @@ export function validateQuestions(questions: QuizQuestion[]) {
 
 export const quizzes: Quiz[] = [
   episode01Quiz, episode02Quiz, episode03Quiz, episode04Quiz, episode05Quiz, episode06Quiz,
-  episode07Quiz, episode08Quiz
+  episode07Quiz, episode08Quiz, episode10Quiz, episode11Quiz
 ].map(bank => {
   const episode = episodes.find(item => item.number === bank.episode);
   if (!episode) throw new Error('Bank kuis tidak memiliki episode: ' + bank.episode);

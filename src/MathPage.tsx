@@ -21,6 +21,8 @@ const lessons = [
     intro: 'Mulai dari 50² dan hitung perubahan luasnya.',
     formula: '49² = 2.500 − 50 − 50 + 1',
     example: 'Bayangkan persegi 50 × 50. Kurangi strip seluas 50 dari sisi kanan dan bawah. Sudut 1 × 1 terkurangi dua kali, jadi tambahkan 1 kembali. Luas akhirnya 2.401.',
+    video: 'assets/matematika-12.mp4',
+    poster: 'assets/matematika-12.webp',
     questions: validateQuestions(squares)
   }
 ];

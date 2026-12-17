@@ -1,0 +1,226 @@
+{
+  "episode": "11",
+  "title": "Latihan Diskon Bertingkat",
+  "questions": [
+    {
+      "text": "Harga sepatu pertama Bima Rp200.000, didiskon 20% lalu 10%. Jika uang pembeli Rp140.000, berapa kekurangannya?",
+      "choices": [
+        "Rp4.000",
+        "Rp20.000",
+        "Rp40.000",
+        "Rp5.000"
+      ],
+      "answer": "Rp4.000",
+      "explanation": "Diskon 20% membuat harga menjadi Rp160.000. Diskon kedua 10% dihitung dari Rp160.000, jadi harga akhir Rp144.000. Kekurangan adalah selisih Rp144.000 dan Rp140.000, yaitu Rp4.000."
+    },
+    {
+      "text": "Harga sepatu biru Rp200.000, didiskon 25% lalu 20%. Jika uang pembeli Rp150.000, berapa kembaliannya?",
+      "choices": [
+        "Rp40.000",
+        "Rp30.000",
+        "Rp10.000",
+        "Rp31.000"
+      ],
+      "answer": "Rp30.000",
+      "explanation": "Diskon 25% membuat harga menjadi Rp150.000. Diskon kedua 20% dihitung dari Rp150.000, jadi harga akhir Rp120.000. Kembalian adalah selisih Rp120.000 dan Rp150.000, yaitu Rp30.000."
+    },
+    {
+      "text": "Harga tas kerja Rp240.000. Diskon 15% diterapkan dulu, lalu diskon 10%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp180.000",
+        "Rp204.000",
+        "Rp183.600",
+        "Rp216.000"
+      ],
+      "answer": "Rp183.600",
+      "explanation": "Diskon 15% membuat harga menjadi Rp204.000. Diskon kedua 10% dihitung dari Rp204.000, jadi harga akhir Rp183.600."
+    },
+    {
+      "text": "Harga buku latihan SKD Rp160.000. Diskon 25% diterapkan dulu, lalu diskon 5%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp112.000",
+        "Rp120.000",
+        "Rp152.000",
+        "Rp114.000"
+      ],
+      "answer": "Rp114.000",
+      "explanation": "Diskon 25% membuat harga menjadi Rp120.000. Diskon kedua 5% dihitung dari Rp120.000, jadi harga akhir Rp114.000."
+    },
+    {
+      "text": "Harga kursi lipat Rp280.000. Diskon 30% diterapkan dulu, lalu diskon 10%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp176.400",
+        "Rp168.000",
+        "Rp196.000",
+        "Rp252.000"
+      ],
+      "answer": "Rp176.400",
+      "explanation": "Diskon 30% membuat harga menjadi Rp196.000. Diskon kedua 10% dihitung dari Rp196.000, jadi harga akhir Rp176.400."
+    },
+    {
+      "text": "Harga jas hujan Rp180.000. Diskon 10% diterapkan dulu, lalu diskon 20%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp126.000",
+        "Rp129.600",
+        "Rp162.000",
+        "Rp144.000"
+      ],
+      "answer": "Rp129.600",
+      "explanation": "Diskon 10% membuat harga menjadi Rp162.000. Diskon kedua 20% dihitung dari Rp162.000, jadi harga akhir Rp129.600."
+    },
+    {
+      "text": "Harga alat tulis Rp125.000. Diskon 20% diterapkan dulu, lalu diskon 8%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp90.000",
+        "Rp100.000",
+        "Rp92.000",
+        "Rp115.000"
+      ],
+      "answer": "Rp92.000",
+      "explanation": "Diskon 20% membuat harga menjadi Rp100.000. Diskon kedua 8% dihitung dari Rp100.000, jadi harga akhir Rp92.000."
+    },
+    {
+      "text": "Harga panci enamel Rp250.000. Diskon 12% diterapkan dulu, lalu diskon 15%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp182.500",
+        "Rp220.000",
+        "Rp212.500",
+        "Rp187.000"
+      ],
+      "answer": "Rp187.000",
+      "explanation": "Diskon 12% membuat harga menjadi Rp220.000. Diskon kedua 15% dihitung dari Rp220.000, jadi harga akhir Rp187.000."
+    },
+    {
+      "text": "Harga karcis pameran Rp300.000. Diskon 10% diterapkan dulu, lalu diskon 10%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp243.000",
+        "Rp240.000",
+        "Rp270.000",
+        "Rp244.000"
+      ],
+      "answer": "Rp243.000",
+      "explanation": "Diskon 10% membuat harga menjadi Rp270.000. Diskon kedua 10% dihitung dari Rp270.000, jadi harga akhir Rp243.000."
+    },
+    {
+      "text": "Harga kotak perkakas Rp400.000. Diskon 35% diterapkan dulu, lalu diskon 5%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp240.000",
+        "Rp247.000",
+        "Rp260.000",
+        "Rp380.000"
+      ],
+      "answer": "Rp247.000",
+      "explanation": "Diskon 35% membuat harga menjadi Rp260.000. Diskon kedua 5% dihitung dari Rp260.000, jadi harga akhir Rp247.000."
+    },
+    {
+      "text": "Harga rangka sepeda Rp500.000. Diskon 20% diterapkan dulu, lalu diskon 5%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp375.000",
+        "Rp400.000",
+        "Rp380.000",
+        "Rp475.000"
+      ],
+      "answer": "Rp380.000",
+      "explanation": "Diskon 20% membuat harga menjadi Rp400.000. Diskon kedua 5% dihitung dari Rp400.000, jadi harga akhir Rp380.000."
+    },
+    {
+      "text": "Harga kamera bekas Rp800.000. Diskon 25% diterapkan dulu, lalu diskon 10%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp520.000",
+        "Rp600.000",
+        "Rp720.000",
+        "Rp540.000"
+      ],
+      "answer": "Rp540.000",
+      "explanation": "Diskon 25% membuat harga menjadi Rp600.000. Diskon kedua 10% dihitung dari Rp600.000, jadi harga akhir Rp540.000."
+    },
+    {
+      "text": "Harga kuota kursus daring Rp320.000. Diskon 15% diterapkan dulu, lalu diskon 15%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp231.200",
+        "Rp224.000",
+        "Rp272.000",
+        "Rp232.200"
+      ],
+      "answer": "Rp231.200",
+      "explanation": "Diskon 15% membuat harga menjadi Rp272.000. Diskon kedua 15% dihitung dari Rp272.000, jadi harga akhir Rp231.200."
+    },
+    {
+      "text": "Harga lemari arsip Rp360.000. Diskon 10% diterapkan dulu, lalu diskon 25%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp234.000",
+        "Rp243.000",
+        "Rp324.000",
+        "Rp270.000"
+      ],
+      "answer": "Rp243.000",
+      "explanation": "Diskon 10% membuat harga menjadi Rp324.000. Diskon kedua 25% dihitung dari Rp324.000, jadi harga akhir Rp243.000."
+    },
+    {
+      "text": "Harga papan gambar Rp180.000. Diskon 20% diterapkan dulu, lalu diskon 12,5%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp121.500",
+        "Rp144.000",
+        "Rp126.000",
+        "Rp157.500"
+      ],
+      "answer": "Rp126.000",
+      "explanation": "Diskon 20% membuat harga menjadi Rp144.000. Diskon kedua 12,5% dihitung dari Rp144.000, jadi harga akhir Rp126.000."
+    },
+    {
+      "text": "Harga jam tangan Rp450.000. Diskon 20% diterapkan dulu, lalu diskon 20%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp270.000",
+        "Rp360.000",
+        "Rp289.000",
+        "Rp288.000"
+      ],
+      "answer": "Rp288.000",
+      "explanation": "Diskon 20% membuat harga menjadi Rp360.000. Diskon kedua 20% dihitung dari Rp360.000, jadi harga akhir Rp288.000."
+    },
+    {
+      "text": "Harga satu set sprei Rp220.000, didiskon 15% lalu 20%. Jika uang pembeli Rp159.600, berapa kembaliannya?",
+      "choices": [
+        "Rp10.000",
+        "Rp16.600",
+        "Rp27.400",
+        "Rp16.400"
+      ],
+      "answer": "Rp10.000",
+      "explanation": "Diskon 15% membuat harga menjadi Rp187.000. Diskon kedua 20% dihitung dari Rp187.000, jadi harga akhir Rp149.600. Kembalian adalah selisih Rp149.600 dan Rp159.600, yaitu Rp10.000."
+    },
+    {
+      "text": "Harga paket tiket keluarga Rp360.000, didiskon 25% lalu 20%. Jika uang pembeli Rp208.000, berapa kekurangannya?",
+      "choices": [
+        "Rp10.000",
+        "Rp8.000",
+        "Rp62.000",
+        "Rp80.000"
+      ],
+      "answer": "Rp8.000",
+      "explanation": "Diskon 25% membuat harga menjadi Rp270.000. Diskon kedua 20% dihitung dari Rp270.000, jadi harga akhir Rp216.000. Kekurangan adalah selisih Rp216.000 dan Rp208.000, yaitu Rp8.000."
+    },
+    {
+      "text": "Harga rak tanaman Rp300.000, didiskon 10% lalu 20%. Jika uang pembeli Rp222.500, berapa kembaliannya?",
+      "choices": [
+        "Rp12.500",
+        "Rp47.500",
+        "Rp6.500",
+        "Rp17.500"
+      ],
+      "answer": "Rp6.500",
+      "explanation": "Diskon 10% membuat harga menjadi Rp270.000. Diskon kedua 20% dihitung dari Rp270.000, jadi harga akhir Rp216.000. Kembalian adalah selisih Rp216.000 dan Rp222.500, yaitu Rp6.500."
+    },
+    {
+      "text": "Harga koper kabin Rp640.000, didiskon 25% lalu 15%. Jika uang pembeli Rp396.000, berapa kekurangannya?",
+      "choices": [
+        "Rp84.000",
+        "Rp148.000",
+        "Rp13.000",
+        "Rp12.000"
+      ],
+      "answer": "Rp12.000",
+      "explanation": "Diskon 25% membuat harga menjadi Rp480.000. Diskon kedua 15% dihitung dari Rp480.000, jadi harga akhir Rp408.000. Kekurangan adalah selisih Rp408.000 dan Rp396.000, yaitu Rp12.000."
+    }
+  ]
+}
