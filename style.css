@@ -6,6 +6,9 @@
 .hero-cta { flex-wrap: wrap; }
 .hero-quiz { color: #fff4e5; font-weight: 650; text-decoration: underline; text-underline-offset: 4px; }
 .nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 5px; }
+@media (max-width: 540px) {
+  .nav nav { flex-wrap: wrap; }
+}
 .hero.klinik-feature, .hero.peta-feature {
   background-color: #273c31;
   background-size: cover, auto 116%;

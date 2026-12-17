@@ -4,6 +4,7 @@ import { currentPage, pageHtml } from './src/document';
 export default defineConfig(({ command, mode }) => ({
   base: './',
   publicDir: false,
+  server: { proxy: { '/api/tes-mingguan': 'http://127.0.0.1:8787' } },
   define: { 'process.env.NODE_ENV': JSON.stringify(mode) },
   plugins: command === 'serve' ? [{
     name: 'studio-dev-pages',

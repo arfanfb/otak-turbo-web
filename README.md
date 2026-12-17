@@ -1,6 +1,6 @@
 # Homepage OTAK TURBO
 
-Buka `index.html` untuk koleksi animasi atau `matematika.html` untuk Matematika Kilat. Halaman, gambar, video, dan bundle React memakai jalur relatif sehingga folder ini bisa dibuka secara lokal atau disalin ke hosting statis.
+Buka `index.html` untuk koleksi animasi, `matematika.html` untuk Matematika Kilat, atau `tes-mingguan.html` untuk latihan SKD. Halaman koleksi dan matematika bisa dibuka secara lokal atau disalin ke hosting statis. Tes Mingguan memakai [API Rust di repo otak-turbo-be](https://github.com/arfanfb/otak-turbo-be).
 
 ## Pengembangan
 
@@ -22,6 +22,6 @@ Vite menampilkan alamat pratinjau lokal. Untuk memeriksa tipe dan membangun vers
 - Edit `src/Guide.tsx` untuk panduan desain. Gaya visual ada di `style.css` dan `panduan.css`.
 - Matematika Kilat memiliki halaman sendiri. Edit materi di `src/MathPage.tsx` dan simpan soal matematikanya di `src/data/matematika/`. Kuis di halaman itu memakai komponen latihan yang sama dengan kuis episode.
 
-Build menghasilkan `index.html`, `matematika.html`, `panduan.html`, dan `build/studio.js`. Tiap halaman sudah berisi HTML saat dibuka. React mengaktifkan pemutar, filter serta kuis di beranda dan Matematika Kilat.
+Build menghasilkan empat halaman HTML dan `build/studio.js`. Tiap halaman sudah berisi HTML saat dibuka. React mengaktifkan pemutar, filter, kuis, dan halaman tes.
 
-Untuk membagikan hasil build, sertakan ketiga HTML, kedua CSS, folder `build/`, dan folder `assets/`.
+Untuk membagikan hasil build, sertakan keempat HTML, ketiga CSS, folder `build/`, dan folder `assets/`. Jalankan API dari repo backend. Vite meneruskan permintaan `/api/tes-mingguan/` ke port lokal 8787. Untuk hosting, sambungkan endpoint tes melalui reverse proxy sesuai panduan API.

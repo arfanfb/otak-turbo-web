@@ -1,26 +1,31 @@
-export type Page = 'home' | 'guide' | 'math';
+export type Page = 'home' | 'guide' | 'math' | 'weekly';
 
 export function currentPage(pathname: string): Page {
   if (pathname.endsWith('/panduan.html')) return 'guide';
   if (pathname.endsWith('/matematika.html')) return 'math';
+  if (pathname.endsWith('/tes-mingguan.html')) return 'weekly';
   return 'home';
 }
 
 export function pageHtml(page: Page, markup: string, script: string) {
   const guide = page === 'guide';
   const math = page === 'math';
-  const title = guide ? 'Panduan desain — OTAK TURBO' : math ? 'Matematika Kilat — OTAK TURBO' : 'OTAK TURBO — Studio latihan soal';
+  const weekly = page === 'weekly';
+  const title = guide ? 'Panduan desain — OTAK TURBO' : math ? 'Matematika Kilat — OTAK TURBO' :
+    weekly ? 'Tes Mingguan SKD — OTAK TURBO' : 'OTAK TURBO — Studio latihan soal';
   return `<!doctype html>
 <html lang="id">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf6ed">
-  ${guide ? '' : math ? '<meta name="description" content="Latihan Matematika Kilat untuk TIU CPNS. Pelajari persen dan kuadrat, lalu cek pemahaman lewat kuis interaktif.">' : '<meta name="description" content="Tebak dulu, lalu cek hitunganmu. Tonton cerita animasi dan coba kuis TIU orisinal dari OTAK TURBO.">'}
+  ${guide ? '' : math ? '<meta name="description" content="Latihan Matematika Kilat untuk TIU CPNS. Pelajari persen dan kuadrat, lalu cek pemahaman lewat kuis interaktif.">' :
+    weekly ? '<meta name="description" content="Latihan SKD CPNS mingguan dengan timer, peta soal TWK, TIU dan TKP, serta hasil latihan."><meta name="referrer" content="strict-origin-when-cross-origin">' :
+    '<meta name="description" content="Tebak dulu, lalu cek hitunganmu. Tonton cerita animasi dan coba kuis TIU orisinal dari OTAK TURBO.">'}
   <title>${title}</title>
   <link rel="icon" href="assets/simbol.svg">
   <link rel="stylesheet" href="style.css">
-${guide ? '  <link rel="stylesheet" href="panduan.css">\n' : ''}  ${script}
+${guide ? '  <link rel="stylesheet" href="panduan.css">\n' : ''}${weekly ? '  <link rel="stylesheet" href="tes-mingguan.css">\n' : ''}  ${script}
 </head>
 <body><div id="root">${markup}</div></body>
 </html>\n`;
