@@ -105,21 +105,35 @@ function clockLabel(seconds: number | undefined) {
   return [Math.floor(seconds / 60), seconds % 60].map(value => String(value).padStart(2, '0')).join(':');
 }
 
-function Exam({ data, busy, seconds, update, finish }: {
-  data: WeeklyState; busy: boolean; seconds?: number;
-  update: (index: number, answer: Answer) => void; finish: () => void;
+function Exam({ data, busy, seconds, message, update, finish }: {
+  data: WeeklyState; busy: boolean; seconds?: number; message: string;
+  update: (index: number, answer: Answer) => Promise<boolean>; finish: () => void;
 }) {
   const questions = data.questions!;
   const answers = data.attempt!.answers;
   const [index, setIndex] = useState(0);
-  const [confirm, setConfirm] = useState(false);
+  const [drafts, setDrafts] = useState<Partial<Record<number, { choice: number | null }>>>({});
   const heading = useRef<HTMLHeadingElement>(null);
+  const confirmation = useRef<HTMLDialogElement>(null);
   const moved = useRef(false);
   const question = questions[index];
   const answer = answers[index];
+  const draft = drafts[index];
+  const choice = draft ? draft.choice : answer.choice;
   const answered = answers.filter(item => item.choice !== null).length;
   const flagged = answers.filter(item => item.flagged).length;
   const disabled = busy || seconds === 0;
+  function clearDraft() {
+    setDrafts(previous => {
+      const next = { ...previous };
+      delete next[index];
+      return next;
+    });
+  }
+  function choose(choice: number | null) {
+    if (choice === answer.choice) clearDraft();
+    else setDrafts(previous => ({ ...previous, [index]: { choice } }));
+  }
   function navigate(next: number) {
     if (next === index) return;
     moved.current = true;
@@ -131,6 +145,15 @@ function Exam({ data, busy, seconds, update, finish }: {
     heading.current?.focus({ preventScroll: true });
     heading.current?.scrollIntoView({ block: 'nearest' });
   }, [index]);
+  function advance() {
+    if (index < questions.length - 1) navigate(index + 1);
+    else confirmation.current?.showModal();
+  }
+  async function saveAndAdvance() {
+    if (draft && !await update(index, { ...answer, choice })) return;
+    clearDraft();
+    advance();
+  }
   return <>
     <div className="weekly-bar">
       <div><strong>{data.pack!.title}</strong><span>{answered}/{questions.length} terjawab · {flagged} ragu</span></div>
@@ -142,25 +165,27 @@ function Exam({ data, busy, seconds, update, finish }: {
         <h2 id="weekly-question" ref={heading} tabIndex={-1}>{question.text}</h2>
         <fieldset disabled={disabled}>
           <legend className="weekly-sr">Pilihan untuk soal {index + 1}</legend>
-          {question.choices.map((choice, number) => <label key={number} className={answer.choice === number ? 'weekly-selected' : ''}>
-            <input type="radio" name={'weekly-answer-' + index} checked={answer.choice === number}
-              onChange={() => update(index, { ...answer, choice: number })} />
-            <b>{String.fromCharCode(65 + number)}</b><span>{choice}</span>
+          {question.choices.map((option, number) => <label key={number} className={choice === number ? 'weekly-selected' : ''}>
+            <input type="radio" name={'weekly-answer-' + index} checked={choice === number}
+              onChange={() => choose(number)} />
+            <b>{String.fromCharCode(65 + number)}</b><span>{option}</span>
           </label>)}
         </fieldset>
+        <p className="weekly-save-state" role="status">{draft ? 'Perubahan belum disimpan.' :
+          answer.choice !== null ? 'Jawaban tersimpan.' : 'Pilih opsi, lalu simpan untuk menghitung jawaban.'}</p>
         <div className="weekly-actions">
           <button type="button" disabled={disabled} aria-pressed={answer.flagged}
-            onClick={() => update(index, { ...answer, flagged: !answer.flagged })}>
+            onClick={() => void update(index, { ...answer, flagged: !answer.flagged })}>
             {answer.flagged ? 'Hapus tanda ragu' : 'Tandai ragu'}
           </button>
-          {answer.choice !== null && <button type="button" disabled={disabled}
-            onClick={() => update(index, { ...answer, choice: null })}>Hapus jawaban</button>}
+          {choice !== null && <button type="button" disabled={disabled}
+            onClick={() => choose(null)}>Kosongkan pilihan</button>}
         </div>
         <div className="weekly-actions weekly-step">
           <button type="button" disabled={busy || index === 0} onClick={() => navigate(index - 1)}>← Sebelumnya</button>
-          <button type="button" className="weekly-primary" disabled={busy} onClick={() => {
-            if (index < questions.length - 1) navigate(index + 1); else setConfirm(true);
-          }}>{index < questions.length - 1 ? 'Soal berikutnya →' : 'Tinjau pengumpulan'}</button>
+          <button type="button" disabled={disabled} onClick={() => { clearDraft(); advance(); }}>Lewatkan soal</button>
+          <button type="button" className="weekly-primary" disabled={disabled || (!draft && choice === null)}
+            onClick={() => void saveAndAdvance()}>Simpan dan lanjutkan →</button>
         </div>
       </section>
       <aside className="weekly-card weekly-overview" aria-label="Peta soal">
@@ -169,18 +194,25 @@ function Exam({ data, busy, seconds, update, finish }: {
           const status = item.flagged ? 'ragu' : item.choice !== null ? 'terjawab' : 'kosong';
           return <button key={i} type="button" className={'weekly-number weekly-' + status}
             aria-current={index === i ? 'step' : undefined} aria-label={`Soal ${i + 1}, ${status}`}
-            disabled={busy} onClick={() => navigate(i)}>{i + 1}</button>;
+            disabled={busy} onClick={() => navigate(i)}>
+            <span>{i + 1}</span>{item.choice !== null && <small aria-hidden="true">{String.fromCharCode(65 + item.choice)}</small>}
+          </button>;
         })}</div>
         <div className="weekly-legend"><span>◻ Kosong</span><span>● Terjawab</span><span>◆ Ragu</span></div>
-        {confirm ? <div className="weekly-confirm" role="group" aria-label="Konfirmasi pengumpulan">
-          <p>{questions.length - answered} soal kosong. Kumpulkan sekarang?</p>
-          <div className="weekly-actions">
-            <button type="button" disabled={busy} onClick={() => setConfirm(false)}>Kembali</button>
-            <button type="button" className="weekly-primary" disabled={busy} onClick={finish}>Kumpulkan</button>
-          </div>
-        </div> : <button type="button" disabled={disabled} onClick={() => setConfirm(true)}>Akhiri tes</button>}
+        <button type="button" disabled={disabled} onClick={() => confirmation.current?.showModal()}>Selesai ujian</button>
       </aside>
     </div>
+    <dialog ref={confirmation} className="weekly-card weekly-confirm" aria-labelledby="weekly-finish-title"
+      onCancel={event => { if (busy) event.preventDefault(); }}>
+      <h2 id="weekly-finish-title">Kumpulkan jawaban?</h2>
+      <p>{answered} dari {questions.length} jawaban tersimpan · {questions.length - answered} soal kosong.</p>
+      {Object.keys(drafts).length > 0 && <p>Masih ada perubahan yang belum disimpan. Hanya jawaban tersimpan yang dinilai.</p>}
+      {message && <p className="weekly-notice" role="alert">{message}</p>}
+      <div className="weekly-actions">
+        <button type="button" disabled={busy} onClick={() => confirmation.current?.close()}>Kembali ke soal</button>
+        <button type="button" className="weekly-primary" disabled={busy} onClick={finish}>Kumpulkan</button>
+      </div>
+    </dialog>
   </>;
 }
 
@@ -190,6 +222,7 @@ export function WeeklyTest() {
   const [serverOffset, setServerOffset] = useState(0);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
+  const [ready, setReady] = useState(false);
   const [retry, setRetry] = useState(0);
   const [expiryChecked, setExpiryChecked] = useState<number>();
   const pending = useRef(false);
@@ -225,7 +258,7 @@ export function WeeklyTest() {
   }, [session, retry]);
 
   async function mutate(path: string, body: object = {}) {
-    if (pending.current) return;
+    if (pending.current) return false;
     pending.current = true;
     setBusy(true);
     setMessage('');
@@ -235,9 +268,12 @@ export function WeeklyTest() {
         googleIdentity()?.disableAutoSelect();
         setSession(false);
         setData(undefined);
+        setReady(false);
       } else receive(await request<WeeklyState>(path, body));
+      return true;
     } catch (err) {
       showError(err as Error);
+      return false;
     } finally {
       pending.current = false;
       setBusy(false);
@@ -263,8 +299,8 @@ export function WeeklyTest() {
         <button type="button" onClick={() => { setMessage(''); setRetry(value => value + 1); }}>Coba lagi</button>}</p>}
       {session === undefined && !message && <p role="status">Memuat tes…</p>}
       {session === false && <section className="weekly-card weekly-intro">
-        <h2>Siap mulai?</h2>
-        <p>Latihan soal TWK, TIU, dan TKP dengan waktu terbatas. Masuk dengan Google agar jawaban tersimpan ke akun lo.</p>
+        <h2>Masuk ke Tes Mingguan</h2>
+        <p>Latihan soal TWK, TIU, dan TKP dengan waktu terbatas. Gunakan akun Google lo untuk masuk.</p>
         <SignIn onSignedIn={signedIn.current} />
         <p className="weekly-muted">Latihan mandiri Otak Turbo. Tes resmi diselenggarakan oleh BKN.</p>
       </section>}
@@ -272,14 +308,27 @@ export function WeeklyTest() {
       {session && data && !data.pack && <section className="weekly-card"><h2>Paket minggu ini belum tersedia</h2>
         <p>Coba latihan yang sudah tersedia di koleksi.</p><a href="index.html#koleksi">Buka koleksi latihan</a></section>}
       {session && data?.pack && !data.attempt && <section className="weekly-card weekly-intro">
-        <h2>{data.pack.title}</h2>
-        <p>{data.pack.questionCount} soal · {Math.ceil(data.pack.durationSeconds / 60)} menit · 1 percobaan</p>
-        <p>Timer berjalan setelah tes dimulai. Jawaban otomatis tersimpan saat lo memilih opsi. Saat waktu habis, server menutup percobaan dengan jawaban terakhir yang tersimpan.</p>
-        <button type="button" className="weekly-primary" disabled={busy} onClick={() => void mutate('start')}>Mulai tes</button>
+        <p className="weekly-kicker">Persiapan ujian</p>
+        <h2>Konfirmasi dan petunjuk</h2>
+        <p>{data.pack.title}</p>
+        <dl className="weekly-pack-facts">
+          <div><dt>Soal</dt><dd>{data.pack.questionCount}</dd></div>
+          <div><dt>Waktu</dt><dd>{Math.ceil(data.pack.durationSeconds / 60)} menit</dd></div>
+          <div><dt>Percobaan</dt><dd>1 per paket</dd></div>
+        </dl>
+        <ol className="weekly-instructions">
+          <li>Timer berjalan sejak lo menekan <strong>Mulai ujian</strong>.</li>
+          <li>Pilih jawaban, lalu tekan <strong>Simpan dan lanjutkan</strong>. Gunakan <strong>Lewatkan soal</strong> atau peta soal untuk pindah.</li>
+          <li>Saat waktu habis atau ujian dikumpulkan, server menghitung nilai dari jawaban yang tersimpan.</li>
+        </ol>
+        <label className="weekly-ready"><input type="checkbox" checked={ready}
+          onChange={event => setReady(event.target.checked)} /> Gue sudah membaca petunjuk dan siap mulai.</label>
+        <button type="button" className="weekly-primary" disabled={busy || !ready}
+          onClick={() => void mutate('start')}>Mulai ujian</button>
       </section>}
       {session && data?.attempt && !data.attempt.finished && data.questions &&
-        <Exam data={data} busy={busy} seconds={seconds} finish={() => void mutate('submit')}
-          update={(index, answer) => void mutate('answer', { index, answer })} />}
+        <Exam data={data} busy={busy} seconds={seconds} message={message} finish={() => void mutate('submit')}
+          update={(index, answer) => mutate('answer', { index, answer })} />}
       {session && data?.attempt?.finished && data.result && <section className="weekly-card">
         <p className="weekly-kicker">{data.pack!.title}</p>
         <h2>Hasil latihan</h2>

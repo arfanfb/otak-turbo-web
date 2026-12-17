@@ -11,7 +11,15 @@
 .weekly-page .weekly-primary { background: var(--weekly-green); color: #fffdf7; border-color: var(--weekly-green); }
 .weekly-page h2 { margin: 0 0 .9rem; line-height: 1.35; }
 .weekly-card { background: #fffdf7; border: 1px solid var(--weekly-line); border-radius: 1rem; padding: clamp(1rem, 3vw, 2rem); }
-.weekly-intro { max-width: 43rem; }
+.weekly-intro { max-width: 43rem; border-top: 4px solid var(--weekly-green); }
+.weekly-intro .weekly-kicker { margin-bottom: .55rem; }
+.weekly-pack-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin: 1rem 0; }
+.weekly-pack-facts div { background: var(--weekly-light); border-radius: .55rem; padding: .6rem .75rem; }
+.weekly-pack-facts dt { font-size: .8rem; color: #365c4b; }
+.weekly-pack-facts dd { font-weight: 800; margin: 0; }
+.weekly-instructions { display: grid; gap: .55rem; padding-inline-start: 1.35rem; }
+.weekly-ready { display: flex; align-items: baseline; gap: .5rem; margin: 1.25rem 0; }
+.weekly-ready input { accent-color: var(--weekly-green); }
 .weekly-muted { color: #526957; font-size: .9rem; }
 .weekly-signin { margin: 1.25rem 0; }
 .weekly-notice { padding: .8rem 1rem; border-radius: .75rem; background: #f9e9cf; color: #543b24; }
@@ -27,15 +35,20 @@
   border: 1px solid var(--weekly-line); border-radius: .7rem; padding: .75rem; cursor: pointer; }
 .weekly-question label.weekly-selected { background: var(--weekly-light); border-color: #4c7658; }
 .weekly-question label input { accent-color: var(--weekly-green); margin: 0; }
+.weekly-save-state { min-height: 1.3rem; margin: -.45rem 0 .85rem; font-size: .84rem; color: #426050; }
 .weekly-actions { display: flex; flex-wrap: wrap; gap: .55rem; align-items: center; }
 .weekly-step { justify-content: space-between; border-top: 1px solid var(--weekly-line); margin-top: 1rem; padding-top: 1rem; }
 .weekly-number-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .35rem; }
-.weekly-page .weekly-number { padding: .48rem .08rem; min-height: 2.3rem; }
+.weekly-page .weekly-number { display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: .25rem; padding: .48rem .08rem; min-height: 2.3rem; }
+.weekly-number small { font-size: .68rem; border-radius: .3rem; padding: 0 .2rem; border: 1px solid currentColor; }
 .weekly-page .weekly-terjawab { background: var(--weekly-light); border-color: #8eac92; }
 .weekly-page .weekly-ragu { background: var(--weekly-amber); border-color: #b79646; }
 .weekly-page .weekly-number[aria-current="step"] { box-shadow: inset 0 0 0 2px var(--weekly-green); }
 .weekly-legend { display: flex; flex-wrap: wrap; gap: .35rem .65rem; margin: .85rem 0; font-size: .8rem; }
-.weekly-confirm { margin-top: .9rem; border-top: 1px solid var(--weekly-line); }
+.weekly-page .weekly-confirm { margin: auto; width: min(90vw, 30rem); }
+.weekly-confirm p + p { margin-top: .6rem; }
+.weekly-confirm .weekly-actions { justify-content: flex-end; margin-top: 1.15rem; }
 .weekly-scores { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; margin: 1rem 0; }
 .weekly-scores div { background: var(--weekly-light); padding: .7rem; border-radius: .5rem; }
 .weekly-scores strong { display: block; font-variant-numeric: tabular-nums; }
