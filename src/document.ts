@@ -20,7 +20,7 @@ export function pageHtml(page: Page, markup: string, script: string) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="${weekly ? '#17243a' : '#faf6ed'}">
   ${guide ? '' : math ? '<meta name="description" content="Latihan Matematika Kilat untuk TIU CPNS. Pelajari persen dan kuadrat, lalu cek pemahaman lewat kuis interaktif.">' :
-    weekly ? '<meta name="description" content="Latihan SKD CPNS mingguan dengan timer, peta soal TWK, TIU dan TKP, serta hasil latihan."><meta name="referrer" content="strict-origin-when-cross-origin">' :
+    weekly ? '<meta name="description" content="Tes mingguan dari modul roadshow SKD CPNS yang sudah dibahas, dengan timer, soal acak, dan hasil latihan."><meta name="referrer" content="strict-origin-when-cross-origin">' :
     '<meta name="description" content="Tebak dulu, lalu cek hitunganmu. Tonton cerita animasi dan coba kuis TIU orisinal dari OTAK TURBO.">'}
   <title>${title}</title>
 ${weekly ? '  <link rel="stylesheet" href="tes-mingguan.css">\n' : '  <link rel="icon" href="assets/simbol.svg">\n  <link rel="stylesheet" href="style.css">\n'}${guide ? '  <link rel="stylesheet" href="panduan.css">\n' : ''}  ${script}

@@ -11,6 +11,7 @@ interface WeeklyPack {
   startsAtMs?: number;
   endsAtMs?: number;
   sections?: { section: string; questionCount: number }[];
+  modules?: { id: string; title: string; href: string; section: string }[];
 }
 interface WeeklyState {
   pack: WeeklyPack | null;
@@ -147,7 +148,15 @@ function Preparation({ pack, busy, message, start }: {
     </p>}
     {!details ? <button className="weekly-primary weekly-detail-action" type="button"
       onClick={() => navigate(true)}>Lihat detail ujian</button> : <>
-      {pack.sections && <section className="weekly-materials" aria-labelledby="weekly-materials-title">
+      {!!pack.modules?.length && <section className="weekly-materials" aria-labelledby="weekly-materials-title">
+        <h3 id="weekly-materials-title">Cakupan minggu ini</h3>
+        <p className="weekly-muted">Soal diacak dari materi berikut. Buka latihan untuk mengulang sebelum mulai.</p>
+        <ul>{pack.modules.map(module => <li key={module.id}>
+          <span>{module.title} <small className="weekly-muted">· {module.section}</small></span>
+          <a href={module.href} aria-label={'Ulangi materi ' + module.title}>Buka latihan</a>
+        </li>)}</ul>
+      </section>}
+      {!pack.modules?.length && pack.sections && <section className="weekly-materials" aria-labelledby="weekly-materials-title">
         <h3 id="weekly-materials-title">Materi ujian</h3>
         <ul>{pack.sections.filter(section => section.questionCount > 0).map(section => <li key={section.section}>
           <span>{sectionNames[section.section] ?? section.section} ({section.section})</span>
@@ -387,7 +396,7 @@ export function WeeklyTest() {
       {session === undefined && !message && <p role="status">Memuat tes…</p>}
       {session === false && <section className="weekly-card weekly-intro">
         <h2>Masuk ke Tes Mingguan</h2>
-        <p>Masuk dengan Google untuk mengerjakan simulasi TWK, TIU, dan TKP.</p>
+        <p>Uji pemahaman dari modul roadshow yang sudah dipelajari. Masuk dengan Google untuk melihat cakupan minggu ini.</p>
         <SignIn onSignedIn={signedIn.current} />
         <p className="weekly-muted">Simulasi latihan mandiri.</p>
       </section>}
