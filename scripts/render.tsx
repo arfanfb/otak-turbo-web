@@ -1,17 +1,25 @@
-import { writeFile } from 'node:fs/promises';
+import { mkdir, writeFile } from 'node:fs/promises';
+import { dirname } from 'node:path';
 import { renderToStaticMarkup, renderToString } from 'react-dom/server';
 import { Home } from '../src/Home';
+import { FormasiPage } from '../src/FormasiPage';
 import { Guide } from '../src/Guide';
 import { MathPage } from '../src/MathPage';
 import { WeeklyTest } from '../src/WeeklyTest';
-import { pageHtml } from '../src/document';
+import { legacyPageHtml, pageHtml, routes } from '../src/document';
 
-const script = '<script defer src="build/studio.js"></script>';
-const home = pageHtml('home', renderToString(<Home />), script);
-const guide = pageHtml('guide', renderToStaticMarkup(<Guide />), '');
-const math = pageHtml('math', renderToString(<MathPage />), script);
-const weekly = pageHtml('weekly', renderToString(<WeeklyTest />), script);
-await Promise.all([
-  writeFile('index.html', home), writeFile('panduan.html', guide), writeFile('matematika.html', math),
-  writeFile('tes-mingguan.html', weekly)
-]);
+const script = '<script defer src="/build/studio.js"></script>';
+const markup = {
+  home: renderToString(<Home />),
+  guide: renderToStaticMarkup(<Guide />),
+  math: renderToString(<MathPage />),
+  weekly: renderToString(<WeeklyTest />),
+  formasi: renderToString(<FormasiPage />),
+};
+
+await Promise.all(routes.map(async ({ page, path, file, previous }) => {
+  const output = file.slice(1);
+  await mkdir(dirname(output), { recursive: true });
+  await writeFile(output, pageHtml(page, markup[page], page === 'guide' ? '' : script));
+  if (previous !== file) await writeFile(previous.slice(1), legacyPageHtml(path));
+}));

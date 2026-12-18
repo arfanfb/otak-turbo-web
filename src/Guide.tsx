@@ -13,14 +13,14 @@ export function Guide() {
         <h2>Logo & simbol</h2>
         <div className="logo-pair">
           <div className="specimen">
-            <img src="assets/logo-otak-turbo.svg" alt="OTAK TURBO dengan simbol otak dan kilat" />
+            <img src="/assets/logo-otak-turbo.svg" alt="OTAK TURBO dengan simbol otak dan kilat" />
           </div>
           <div className="avatar">
-            <img src="assets/simbol.svg" alt="Simbol avatar OTAK TURBO" />
+            <img src="/assets/simbol.svg" alt="Simbol avatar OTAK TURBO" />
           </div></div>
         <p>Kontur otak membungkus kilat yang menandai momen menemukan jawaban. Huruf kapital yang condong ke depan menggemakan arah kilat. Pakai logo lengkap pada header atau kredit akhir, dan simbol saja untuk avatar serta favicon.</p>
         <p>Sisakan ruang kosong minimal seperempat tinggi simbol di sekeliling logo. Lebar minimum logo lengkap 120 px dan simbol mandiri 24 px. Pertahankan proporsi asli. Pada foto yang ramai, letakkan logo di atas bidang kertas polos.</p>
-        <div className="downloads"><a href="assets/logo-otak-turbo.svg" download>Unduh logo SVG ↓</a><a href="assets/simbol.svg" download>Unduh simbol SVG ↓</a><a href="assets/avatar-otak-turbo.png" download>Unduh avatar PNG ↓</a>
+        <div className="downloads"><a href="/assets/logo-otak-turbo.svg" download>Unduh logo SVG ↓</a><a href="/assets/simbol.svg" download>Unduh simbol SVG ↓</a><a href="/assets/avatar-otak-turbo.png" download>Unduh avatar PNG ↓</a>
         </div></section>
       <section>
         <h2>Warna studio</h2>
@@ -55,7 +55,7 @@ export function Guide() {
       </section>
       <section>
         <h2>Gambar & gerak</h2>
-        <img className="sample-frame" src="assets/radio-panorama.webp" alt="Contoh cahaya hangat, material dof, dan ruang judul di sisi kiri presenter" />
+        <img className="sample-frame" src="/assets/radio-panorama.webp" alt="Contoh cahaya hangat, material dof, dan ruang judul di sisi kiri presenter" />
         <p>Bangun suasana dengan miniatur 3D hangat, material dof, dan lingkungan Indonesia. Pemeran mengikuti cerita. Simpan frame pemeran yang terpilih sebagai acuan wajah dan kostum di klip berikutnya.</p>
         <p>Beri tokoh pekerjaan yang jelas, seperti melihat jam atau memasang headphone. Potong ketika perhatian penonton berpindah. Buat master vertikal 9:16 dan tempel angka, subtitle, serta polling di editor. Periksa keterbacaan pada ukuran ponsel sebelum ekspor.</p>
         <details><summary>Brief dua sampul panorama</summary>

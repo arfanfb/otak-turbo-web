@@ -1,3 +1,4 @@
+import { cleanPageLink, pagePaths } from './document';
 import { useEffect, useRef, useState } from 'react';
 
 interface Answer { choice: number | null; flagged: boolean }
@@ -153,7 +154,7 @@ function Preparation({ pack, busy, message, start }: {
         <p className="weekly-muted">Soal diacak dari materi berikut. Buka latihan untuk mengulang sebelum mulai.</p>
         <ul>{pack.modules.map(module => <li key={module.id}>
           <span>{module.title} <small className="weekly-muted">· {module.section}</small></span>
-          <a href={module.href} aria-label={'Ulangi materi ' + module.title}>Buka latihan</a>
+          <a href={cleanPageLink(module.href)} aria-label={'Ulangi materi ' + module.title}>Buka latihan</a>
         </li>)}</ul>
       </section>}
       {!pack.modules?.length && pack.sections && <section className="weekly-materials" aria-labelledby="weekly-materials-title">
@@ -387,7 +388,7 @@ export function WeeklyTest() {
       <div className="weekly-container">
         <div><span>Tes Mingguan</span><h1>Simulasi SKD</h1></div>
         {session ? <button type="button" disabled={busy} onClick={() => void mutate('logout')}>Keluar akun</button> :
-          <a href="index.html">Kembali ke beranda</a>}
+          <a href={pagePaths.home}>Kembali ke beranda</a>}
       </div>
     </header>
     <main className="weekly-container weekly-page" id="pilihan">
@@ -402,7 +403,7 @@ export function WeeklyTest() {
       </section>}
       {session && !data && !message && <p role="status">Memuat paket…</p>}
       {session && data && !data.pack && <section className="weekly-card"><h2>Paket minggu ini belum tersedia</h2>
-        <p>Coba latihan yang sudah tersedia di koleksi.</p><a href="index.html#koleksi">Buka koleksi latihan</a></section>}
+        <p>Coba latihan yang sudah tersedia di koleksi.</p><a href="/#koleksi">Buka koleksi latihan</a></section>}
       {session && data?.pack && !data.attempt &&
         <Preparation pack={data.pack} busy={busy} message={message} start={() => void mutate('start')} />}
       {session && data?.attempt && !data.attempt.finished && data.questions &&
@@ -415,7 +416,7 @@ export function WeeklyTest() {
         <div className="weekly-scores">{data.result.sections.map(result => <div key={result.section}>
           <span>{result.section}</span><strong>{result.score} / {result.max}</strong>
         </div>)}</div>
-        <a href="index.html#koleksi">Lanjut latihan soal →</a>
+        <a href="/#koleksi">Lanjut latihan soal →</a>
       </section>}
     </main>
   </>;

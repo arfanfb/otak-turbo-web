@@ -1,6 +1,6 @@
 # Homepage OTAK TURBO
 
-Buka `index.html` untuk koleksi animasi, `matematika.html` untuk Matematika Kilat, atau `tes-mingguan.html` untuk latihan SKD. Halaman koleksi dan matematika bisa dibuka secara lokal atau disalin ke hosting statis. Tes Mingguan memakai [API Rust di repo otak-turbo-be](https://github.com/arfanfb/otak-turbo-be).
+Buka `/` untuk koleksi animasi, `/matematika/` untuk Matematika Kilat, `/tes-mingguan/` untuk latihan SKD, atau `/panduan/` untuk panduan desain. Tes Mingguan memakai [API Rust di repo otak-turbo-be](https://github.com/arfanfb/otak-turbo-be).
 
 ## Pengembangan
 
@@ -22,6 +22,8 @@ Vite menampilkan alamat pratinjau lokal. Untuk memeriksa tipe dan membangun vers
 - Edit `src/Guide.tsx` untuk panduan desain. Gaya visual ada di `style.css` dan `panduan.css`.
 - Matematika Kilat memiliki halaman sendiri. Edit materi di `src/MathPage.tsx` dan simpan soal matematikanya di `src/data/matematika/`. Kuis di halaman itu memakai komponen latihan yang sama dengan kuis episode.
 
-Build menghasilkan empat halaman HTML dan `build/studio.js`. Tiap halaman sudah berisi HTML saat dibuka. React mengaktifkan pemutar, filter, kuis, dan halaman tes.
+Build menghasilkan `index.html` di root dan di folder `matematika/`, `tes-mingguan/`, `panduan/`, serta `formasi/`. Tiap halaman sudah berisi HTML saat dibuka. React memakai `build/studio.js` untuk mengaktifkan pemutar, filter, kuis, dan halaman tes. Tautan lama seperti `/matematika.html#persen` diteruskan ke `/matematika/#persen`.
 
-Untuk membagikan hasil build, sertakan keempat HTML, ketiga CSS, folder `build/`, dan folder `assets/`. Jalankan API dari repo backend. Vite meneruskan permintaan `/api/tes-mingguan/` ke port lokal 8787. Untuk hosting, sambungkan endpoint tes melalui reverse proxy sesuai panduan API.
+Untuk deploy di root domain, salin halaman dan folder hasil build, semua CSS, `build/`, serta `assets/`. Sertakan file `.html` lama di root bersama halaman baru agar tautan yang sudah dibagikan tetap berfungsi. Hosting statis perlu menyajikan `index.html` pada permintaan halaman folder. Vite meneruskan `/api/tes-mingguan/` dan `/api/formasi/` ke port lokal 8787. Untuk hosting, sambungkan kedua endpoint melalui reverse proxy sesuai panduan API.
+
+[Cari Formasi](https://otakturbo.ai.id/formasi/) memakai snapshot SQLite Seleksi CASN Nasional 2026. Backend perlu variabel `FORMASI_DB` yang mengarah ke file snapshot. Filter pendidikan mencocokkan satu kualifikasi utuh, misalnya `S-1 Teknik Informatika`. Pengunjung membuka detail tanpa Google Sign-In. Seluruh pendaftaran dilakukan melalui SSCASN.

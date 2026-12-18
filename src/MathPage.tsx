@@ -11,8 +11,8 @@ const lessons = [
     intro: 'Ubah persen jadi pecahan supaya hitungannya lebih singkat.',
     formula: '12,5% = ⅛',
     example: 'Satu bagian dari delapan bagian yang sama besarnya adalah 12,5%. Jadi 12,5% dari 240 bisa dihitung dengan 240 ÷ 8 = 30.',
-    video: 'assets/matematika-09.mp4',
-    poster: 'assets/matematika-09.webp',
+    video: '/assets/matematika-09.mp4',
+    poster: '/assets/matematika-09.webp',
     questions: validateQuestions(percent)
   },
   {
@@ -21,8 +21,8 @@ const lessons = [
     intro: 'Mulai dari 50² dan hitung perubahan luasnya.',
     formula: '49² = 2.500 − 50 − 50 + 1',
     example: 'Bayangkan persegi 50 × 50. Kurangi strip seluas 50 dari sisi kanan dan bawah. Sudut 1 × 1 terkurangi dua kali, jadi tambahkan 1 kembali. Luas akhirnya 2.401.',
-    video: 'assets/matematika-12.mp4',
-    poster: 'assets/matematika-12.webp',
+    video: '/assets/matematika-12.mp4',
+    poster: '/assets/matematika-12.webp',
     questions: validateQuestions(squares)
   }
 ];

@@ -1,0 +1,103 @@
+.formasi-page {
+  --formasi-line: #dcd4c4;
+  --formasi-muted: #6a695b;
+  padding: 38px 0 76px;
+}
+.formasi-intro { background: #25372b; color: #fff9ec; padding: clamp(24px, 5vw, 62px); border-radius: 18px; }
+.formasi-intro h1 { font: normal clamp(55px, 8vw, 98px)/.95 var(--serif); letter-spacing: -.06em; margin: 15px 0; }
+.formasi-intro h1 em { color: #ffd994; font-weight: normal; }
+.formasi-intro p + p { margin-top: 12px; }
+.formasi-source { font-size: .88rem; color: #f1ddae; }
+.formasi-source a { text-decoration: underline; text-underline-offset: 3px; }
+.formasi-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--formasi-line);
+  border-radius: 14px;
+  margin: 20px 0 30px;
+  background: #fffaf0;
+}
+.formasi-filters label { font-size: .88rem; font-weight: 650; display: grid; gap: 5px; }
+.formasi-filters :is(input, select) {
+  min-width: 0;
+  width: 100%;
+  border: 1px solid #bab4a7;
+  border-radius: 7px;
+  padding: 9px 10px;
+  color: var(--ink);
+  background: #fffdf7;
+  font: inherit;
+  font-weight: 400;
+}
+.formasi-filters :is(input,select):focus-visible { outline: 2px solid #a65935; outline-offset: 2px; }
+.formasi-actions { display: flex; gap: 8px; align-items: end; justify-content: end; flex-wrap: wrap; }
+.formasi-actions button:not(.primary), .formasi-pagination button, .formasi-button {
+  border: 1px solid var(--formasi-line);
+  background: #fffaf0;
+  color: var(--ink);
+  border-radius: 7px;
+  padding: 9px 13px;
+}
+.formasi-actions .primary { padding: 9px 14px; }
+.formasi-results { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 26px; align-items: start; }
+.formasi-list h2, .formasi-detail h2 { font-size: clamp(27px, 4vw, 42px); overflow-wrap: anywhere; }
+.formasi-count, .formasi-instansi { color: var(--formasi-muted); margin: 4px 0 12px; }
+.formasi-items { list-style: none; padding: 0; display: grid; gap: 8px; margin: 0; }
+.formasi-card {
+  text-align: left;
+  border: 1px solid var(--formasi-line);
+  border-radius: 9px;
+  background: #fffaf0;
+  color: var(--ink);
+  width: 100%;
+  padding: 14px 16px;
+  display: grid;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+.formasi-card strong { font-size: 1.02rem; }
+.formasi-card > span { font-size: .84rem; color: var(--formasi-muted); }
+.formasi-card:is(:hover,[aria-pressed=true]) { border-color: #57735c; background: #f3f3e6; }
+.formasi-card-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 3px; }
+.formasi-card-meta b { color: #35503c; background: #e5ecdc; padding: 2px 7px; border-radius: 4px; }
+.formasi-detail {
+  background: #fffaf0;
+  border: 1px solid var(--formasi-line);
+  border-radius: 13px;
+  padding: clamp(16px, 3vw, 28px);
+  scroll-margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 851px) {
+  .formasi-detail {
+    position: sticky;
+    top: 12px;
+    max-height: calc(100dvh - 24px);
+    overflow: auto;
+  }
+}
+.formasi-detail h2 + p { margin-top: 8px; }
+.formasi-detail h3 { margin: 18px 0 4px; }
+.formasi-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 18px 0; }
+.formasi-summary div { background: #f3eddd; padding: 10px; border-radius: 7px; }
+.formasi-summary dt { color: var(--formasi-muted); font-size: .8rem; }
+.formasi-summary dd { margin: 0; font-weight: 650; }
+.formasi-qualifications { padding-left: 20px; margin: 6px 0; }
+.formasi-docs { margin: 6px 0; padding-left: 21px; }
+.formasi-docs li { margin-bottom: 10px; }
+.formasi-docs small { display: block; color: #45604d; font-weight: 650; }
+.formasi-official { margin-top: 15px; }
+.formasi-back { display: none; margin-bottom: 9px; }
+.formasi-pagination { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 14px; }
+.formasi-pagination button:disabled { opacity: .45; cursor: default; }
+@media (max-width: 850px) {
+  .formasi-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .formasi-results { grid-template-columns: 1fr; }
+  .formasi-back { display: inline-block; }
+}
+@media (max-width: 540px) {
+  .formasi-filters { grid-template-columns: 1fr; }
+  .formasi-actions { justify-content: start; }
+}

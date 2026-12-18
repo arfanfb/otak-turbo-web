@@ -1,3 +1,4 @@
+import { pagePaths } from './document';
 import { useRef, useState } from 'react';
 import { collection, episodes, quizzes } from './catalog';
 import type { Episode, Story } from './catalog';
@@ -108,7 +109,7 @@ function About() {
         <div>
           <p>OTAK TURBO bikin latihan soal lewat animasi pendek untuk YouTube Shorts dan Instagram Reels. Kamu diajak ikut mikir bareng mandor di proyek atau kru yang mengejar jam siaran, lalu cek alasan di balik jawabannya.</p>
           <p>Seri perdana membahas TIU untuk latihan CPNS/SKD. TOEFL ITP disiapkan sebagai seri sepanjang tahun. Tiap soal kami susun sendiri dan kami periksa kuncinya.</p>
-          <a className="textlink" href="panduan.html">Lihat identitas studio ↗</a>
+          <a className="textlink" href={pagePaths.guide}>Lihat identitas studio ↗</a>
         </div>
       </div>
     </section>
